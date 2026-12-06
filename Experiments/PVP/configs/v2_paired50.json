@@ -1,0 +1,35 @@
+{
+  "sampling_mode": "food_account",
+  "seed": 20261127,
+  "dataset_seed": 2026112816,
+  "workers": 4,
+  "budget_seconds": 3600,
+  "finalization_seconds": 300,
+  "train_cases": 64,
+  "validation_cases": 64,
+  "test_cases": 128,
+  "account": {
+    "stages": [
+      20,
+      30,
+      40
+    ],
+    "budget_variation": 0.1,
+    "main_share": 0.8,
+    "star_min": 0,
+    "star_max": 5,
+    "enhance_base": 10,
+    "enhance_variation": 0.1
+  },
+  "ppo": {
+    "n_steps": 192,
+    "batch_size": 128,
+    "n_epochs": 4
+  },
+  "battle": {
+    "harness": "out/BattleLab/harness/P10Battle.Harness.dll",
+    "timeout_s": 15,
+    "retries": 0
+  },
+  "max_updates": 50
+}

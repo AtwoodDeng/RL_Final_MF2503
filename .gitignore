@@ -60,3 +60,6 @@ obj/
 # Historical frozen source copies and measured capacity output.
 /Learn/Train/*/reference/
 /Level/Script/configs/mechanism_capacity.json
+# Reviewed paired experiment configuration templates; no results/data.
+!/Experiments/PVP/configs/v1_paired50.json
+!/Experiments/PVP/configs/v2_paired50.json
