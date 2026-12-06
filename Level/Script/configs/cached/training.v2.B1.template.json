@@ -1,0 +1,38 @@
+{
+  "status": "TEMPLATE_NOT_TRAINING_READY",
+  "obsVersion": "level_structured_v2",
+  "representation": "B1",
+  "configs": [],
+  "schema": null,
+  "signalAudit": null,
+  "eventVerification": null,
+  "seed": 20261202,
+  "trainSeeds": [
+    31001,
+    31002,
+    31003,
+    31004,
+    31005
+  ],
+  "validationSeeds": [
+    41001,
+    41002
+  ],
+  "testSeeds": [
+    51001,
+    51002
+  ],
+  "device": "cpu",
+  "totalTimesteps": 20000,
+  "ppo": {
+    "learning_rate": 0.0003,
+    "n_steps": 1024,
+    "batch_size": 128,
+    "n_epochs": 4,
+    "gamma": 1,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.01,
+    "max_grad_norm": 0.5
+  }
+}

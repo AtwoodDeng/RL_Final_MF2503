@@ -1,0 +1,62 @@
+# Only source code, project files, documentation and reviewed configuration.
+# New file types must be explicitly allowed below.
+*
+!*/
+!.gitignore
+!.gitattributes
+!*.py
+!*.cs
+!*.csproj
+!*.sln
+!*.props
+!*.targets
+!*.ps1
+!*.sh
+!*.bat
+!*.cmd
+!*.toml
+!*.md
+!requirements*.txt
+!/Docs/*.pdf
+
+# Reviewed runtime configuration (not generated runs or calibrated datasets).
+!/Level/Script/configs/*.json
+!/Level/Script/configs/cached/*.json
+!/PVP/Script/configs/*.json
+!/PVP/Script/ppo_attention/configs/*.json
+!/PVP/Script/double_dqn_v2/configs/*.json
+!/PVP/DoubleDQN/configs/*.json
+!/PVP/v2/Script/configs/*.json
+
+# Local experiment outputs, archives, data and build artifacts.
+/Milestone/
+/Level/InputBackup/
+/Level/Script/BattleLab/
+/PVP/Data/
+/PVP/DoubleDQNResults/
+results/
+_local/
+raw/
+artifacts/
+checkpoints/
+models/
+cache/
+test-results/
+pytest-*/
+pytest_*/
+.pytest_cache/
+__pycache__/
+.venv/
+venv/
+node_modules/
+bin/
+obj/
+*.egg-info/
+.git/
+.env*
+# Duplicate documents with corrupted filenames.
+/Level/鐎圭偤鐛欑拋鏉跨秿.md
+/Level/瀹為獙璁板綍.md
+# Historical frozen source copies and measured capacity output.
+/Learn/Train/*/reference/
+/Level/Script/configs/mechanism_capacity.json

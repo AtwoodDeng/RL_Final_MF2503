@@ -1,0 +1,17 @@
+{
+  "seed": 20261127,
+  "workers": 4,
+  "budget_seconds": 1800,
+  "finalization_seconds": 300,
+  "device": "cpu",
+  "train_cases": 32,
+  "validation_cases": 12,
+  "test_cases": 12,
+  "max_updates": 10000,
+  "level": 30,
+  "star": 0,
+  "equipment_id": 260004,
+  "enhance_level": 10,
+  "ppo": {"n_steps": 192, "batch_size": 128, "n_epochs": 4},
+  "battle": {"timeout_s": 15, "retries": 1}
+}

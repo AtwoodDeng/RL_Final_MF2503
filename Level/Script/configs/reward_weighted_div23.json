@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "mode": "r1_weighted",
+  "weights": {
+    "normal": 0.043478260869565216,
+    "elite": 0.13043478260869565,
+    "boss": 0.43478260869565216
+  },
+  "alpha": 1,
+  "terminalBonus": 0,
+  "gamma": 1
+}

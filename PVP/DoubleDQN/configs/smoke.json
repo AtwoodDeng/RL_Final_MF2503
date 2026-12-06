@@ -1,0 +1,13 @@
+{
+  "algorithm": "masked_double_dqn_v1",
+  "environment": {
+    "sampling_mode": "food_account", "seed": 20261127, "dataset_seed": 20261128,
+    "workers": 2, "budget_seconds": 180, "finalization_seconds": 45,
+    "train_cases": 2, "validation_cases": 2, "test_cases": 2,
+    "account": {"stages": [20, 30, 40], "budget_variation": 0.1, "main_share": 0.8,
+                "star_min": 0, "star_max": 5, "enhance_base": 10, "enhance_variation": 0.1},
+    "battle": {"harness": "out/BattleLab/harness/P10Battle.Harness.dll", "timeout_s": 15, "retries": 0}
+  },
+  "dqn": {"capacity": 256, "warmup_episodes": 4, "batch_size": 16, "target_interval": 2,
+          "epsilon_episodes": 16, "max_episodes": 8, "eval_every_episodes": 8, "checkpoint_every_episodes": 4}
+}

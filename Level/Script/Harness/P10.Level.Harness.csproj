@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>P10Battle.Harness</AssemblyName>
+    <RootNamespace>P10Battle.Harness</RootNamespace>
+    <BattleLibDir Condition="'$(BattleLibDir)' == ''">$(MSBuildThisFileDirectory)../../../../out/BattleLab/lib</BattleLibDir>
+    <DefineConstants>P10_BATTLE_LOG</DefineConstants>
+    <DefaultItemExcludes>$(DefaultItemExcludes);obj/**;bin/**</DefaultItemExcludes>
+    <NoWarn>$(NoWarn);CS0168;CS0219;CS0414;CS0618;CS0649;CS1591;CS8632</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Read-only shared sources; all modifications belong to Research/Level/Script. -->
+    <Compile Include="../../../../Tools/BattleLab/P10Battle.Harness/*.cs" Link="Shared/%(Filename)%(Extension)" />
+    <Reference Include="P10Framework"><HintPath>$(BattleLibDir)/P10Framework.dll</HintPath></Reference>
+    <Reference Include="P10Battle.Core"><HintPath>$(BattleLibDir)/P10Battle.Core.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

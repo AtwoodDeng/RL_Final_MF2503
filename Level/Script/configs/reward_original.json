@@ -1,0 +1,12 @@
+{
+  "enabled": false,
+  "mode": "r0",
+  "weights": {
+    "normal": 1,
+    "elite": 3,
+    "boss": 10
+  },
+  "alpha": 1,
+  "terminalBonus": 0,
+  "gamma": 1
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "name": "level_120113_smoke",
+  "fps": 15,
+  "seed": 12345,
+  "waveSeed": 12345,
+  "maxFrames": 900,
+  "waveSourceMode": "stage",
+  "stageId": 120113,
+  "healingRes": 1000,
+  "isDuelMode": false,
+  "layoutFile": "out/BattleLab/Data/layout_battlejd.json",
+  "playerUnits": [
+    {"unitId": "1013002", "posRow": "Front", "posIndex": 1, "useTableProperty": true, "level": 12, "star": 0, "equipSpecs": ""},
+    {"unitId": "1011007", "posRow": "Front", "posIndex": 2, "useTableProperty": true, "level": 12, "star": 0, "equipSpecs": ""},
+    {"unitId": "1012003", "posRow": "Front", "posIndex": 3, "useTableProperty": true, "level": 12, "star": 0, "equipSpecs": ""}
+  ],
+  "selectionPolicy": {"name": "first"},
+  "autoRespond": {"mode": "firstOption", "delayFrames": 1},
+  "battleLog": {"enabled": false},
+  "waves": []
+}

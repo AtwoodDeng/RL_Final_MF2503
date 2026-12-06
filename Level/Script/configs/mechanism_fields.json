@@ -1,0 +1,2449 @@
+{
+ "capacities": {
+  "nodes": 2048,
+  "edges": 4096,
+  "groups": 2048
+ },
+ "nodeKinds": [
+  "AcquiredSelection",
+  "AcquisitionHistory",
+  "Armor",
+  "BoundSkillGroup",
+  "BuffCast",
+  "BuffCastEntry",
+  "BuffDefinition",
+  "BuffModifierList",
+  "BulletEffect",
+  "CandidateEffects",
+  "ComboDirection",
+  "CounterDefinition",
+  "CounterReference",
+  "Damage",
+  "DamageModifier",
+  "DamageModifierList",
+  "EventEffect",
+  "ExecutionStep",
+  "Formula",
+  "MpChange",
+  "NoDamage",
+  "ParameterRef",
+  "PassiveAction",
+  "PropertyEffects",
+  "PropertyOp",
+  "ReferenceSet",
+  "RosterTarget",
+  "SelectionDefinition",
+  "SelectionEffect",
+  "SelectionMembershipRule",
+  "SingleBuffModifier",
+  "SkillCast",
+  "SkillDefinition",
+  "SkillExecution",
+  "SkillGroupDefinition",
+  "SkillInstance",
+  "TargetRule",
+  "TriggerCondition",
+  "TriggerRule"
+ ],
+ "categories": {
+  "actionTargetSource": {
+   "values": [
+    "ParentBuffCast",
+    "ParentDamage",
+    "ParentSingleBuff",
+    "Selector"
+   ],
+   "source": "TriggerActionor.Deal parentInfo consumption",
+   "kinds": [
+    "PassiveAction"
+   ],
+   "required": true
+  },
+  "actionTemplate": {
+   "values": [
+    "act_armor",
+    "act_buff",
+    "act_buff_dmg",
+    "act_mod_buff",
+    "act_mod_dmg",
+    "act_mod_single_buff",
+    "act_mp",
+    "act_property",
+    "act_skill",
+    "act_skill_yellow",
+    "act_team_property"
+   ],
+   "source": "PassiveInfo.ActionTemplate",
+   "kinds": [
+    "PassiveAction"
+   ],
+   "required": true
+  },
+  "affectRange": {
+   "values": [
+    "AllFriendUnit",
+    "None",
+    "Self",
+    "TeamUpgrade"
+   ],
+   "source": "SkillSelectionData.affectRange",
+   "kinds": [
+    "SelectionDefinition"
+   ],
+   "required": true
+  },
+  "basis": {
+   "values": [
+    "FixedValue",
+    "None",
+    "ParentDamgeCount",
+    "ParentTargetBadEffectCount",
+    "SelfArmor",
+    "SelfArmorMax",
+    "SelfAttack",
+    "SelfDef",
+    "SelfHpCurrent",
+    "SelfHpMax",
+    "SelfMagicAttack",
+    "SelfMagicDef",
+    "SelfMpMax",
+    "TargetBadEffectCount",
+    "TargetBadEffectKindCount",
+    "TargetHp",
+    "TargetHpMax",
+    "TargetOpponentPhysicsLevel",
+    "TeamAtk",
+    "TeamHpMaxSum",
+    "TeamLevel",
+    "TeamMagicAtk"
+   ],
+   "source": "P10DamageProp.PropType; candidate[0].BulletData.BaseValuePropType; candidate[0].BulletDataSec.BaseValuePropType; +99 more",
+   "kinds": [
+    "Armor",
+    "Damage",
+    "MpChange"
+   ],
+   "required": true
+  },
+  "buffCastMode": {
+   "values": [
+    "All",
+    "None",
+    "RandomOne"
+   ],
+   "source": "FsBuffCasterConfig.casterType",
+   "kinds": [
+    "BuffCast"
+   ],
+   "required": true
+  },
+  "buffCountCover": {
+   "values": [
+    "Combine",
+    "UseBigger",
+    "UseNew",
+    "UseOld",
+    "UseSmaller"
+   ],
+   "source": "BuffData.CountCoverType",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": true
+  },
+  "buffCover": {
+   "values": [
+    "Ignore",
+    "UseNew",
+    "UseOld"
+   ],
+   "source": "BuffData.BuffCoverType",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": true
+  },
+  "buffCoverCheck": {
+   "values": [
+    "Independent",
+    "Key",
+    "Key_Source",
+    "Key_Source_Other",
+    "None",
+    "UniqueId"
+   ],
+   "source": "BuffData.CoverCheckType",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": true
+  },
+  "buffDuration": {
+   "values": [
+    "ByTime",
+    "ByTurn",
+    "None"
+   ],
+   "source": "BuffData.durationType",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": true
+  },
+  "buffHandler": {
+   "values": [
+    "IntervalDot",
+    "LayerProperty",
+    "Marker",
+    "StateFlags",
+    "TriggeredDamage"
+   ],
+   "source": "Core Buff handler dispatch",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": true
+  },
+  "buffTimeCover": {
+   "values": [
+    "CombineOldNew",
+    "CombineRemainNew",
+    "UseNew",
+    "UseOld",
+    "UseOldNewBigger",
+    "UseOldNewSmaller",
+    "UseRemain",
+    "UseRemainNewBigger",
+    "UseRemainNewSmaller"
+   ],
+   "source": "BuffData.RemainTimeCoverType",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": true
+  },
+  "buffTrigger": {
+   "values": [
+    "Always",
+    "ByInterval",
+    "ByReceiveDamage",
+    "None",
+    "OnTurnBegin",
+    "OnTurnEnd"
+   ],
+   "source": "BuffData.triggerType",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": true
+  },
+  "bulletEffect": {
+   "values": [
+    "ARM",
+    "DMG",
+    "MPU",
+    "None"
+   ],
+   "source": "BulletInfo.EffectType",
+   "kinds": [
+    "BulletEffect"
+   ],
+   "required": true
+  },
+  "calculation": {
+   "values": [
+    "Exp",
+    "Multiply",
+    "MultiplyAC",
+    "MultiplyCounter",
+    "MultiplyOT",
+    "None",
+    "UseA"
+   ],
+   "source": "P10Ext.GetParamCalculation",
+   "kinds": [
+    "Formula"
+   ],
+   "required": true
+  },
+  "castType": {
+   "values": [
+    "BoneAtStart",
+    "BoneUpdate",
+    "None",
+    "TowardTarget",
+    "UnitAnchorUpdate",
+    "World"
+   ],
+   "source": "P10SkillAnimatonData.CastType",
+   "kinds": [
+    "SkillExecution"
+   ],
+   "required": true
+  },
+  "comboCamp": {
+   "values": [
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "source": "FsComboPoolEntry.TargetId/Camp",
+   "kinds": [
+    "ComboDirection"
+   ],
+   "required": false
+  },
+  "comboDirection": {
+   "values": [
+    "11",
+    "12",
+    "21",
+    "22",
+    "31",
+    "32"
+   ],
+   "source": "FsComboPoolEntry.Type",
+   "kinds": [
+    "ComboDirection"
+   ],
+   "required": true
+  },
+  "comboRarity": {
+   "values": [
+    "Common",
+    "Epic",
+    "Good",
+    "Legendary",
+    "Mythic",
+    "Rare"
+   ],
+   "source": "Phase1Rarity/displayed rarity",
+   "kinds": [
+    "ComboDirection"
+   ],
+   "required": true
+  },
+  "counterScope": {
+   "values": [
+    "OwningSkill"
+   ],
+   "source": "P10Ext.GetCounterValueForCalculation",
+   "kinds": [
+    "CounterReference"
+   ],
+   "required": false
+  },
+  "counterVisibility": {
+   "values": [
+    "HeroHud",
+    "Unproven"
+   ],
+   "source": "BattleHeroSkillHudModel.Collect/BattleCommonUI.TickHeroSkillHudCounters",
+   "kinds": [
+    "SkillInstance"
+   ],
+   "required": false
+  },
+  "damageModifierTarget": {
+   "values": [
+    "DamagePct",
+    "DirectValueAdd",
+    "DmgAdd",
+    "DmgCnt",
+    "ExtraAccurate",
+    "ExtraAllDefPct",
+    "ExtraAllDmgPct",
+    "ExtraCauseHealPct",
+    "ExtraCriticalBonus",
+    "ExtraCriticalPct",
+    "ExtraCriticalPctDef",
+    "ExtraDamageBase",
+    "ExtraDefReduce",
+    "ExtraDefend",
+    "ExtraDodge",
+    "ExtraEffectAccurate",
+    "ExtraGetHealPct",
+    "ExtraMagicDefPct",
+    "ExtraMagicDefend",
+    "ExtraMagicDmgPct",
+    "ExtraPhysicsDefPct",
+    "ExtraPhysicsDmgPct",
+    "ExtraSelfValue",
+    "MagicIncExpAdd",
+    "ModifyDamageByStep",
+    "None",
+    "SuperCritMark"
+   ],
+   "source": "FsDamageModifier.modifierTarget",
+   "kinds": [
+    "DamageModifier"
+   ],
+   "required": true
+  },
+  "damageType": {
+   "values": [
+    "Holy",
+    "Magic",
+    "Physics"
+   ],
+   "source": "P10DamageProp.DamageType",
+   "kinds": [
+    "Damage"
+   ],
+   "required": true
+  },
+  "effectCondition": {
+   "values": [
+    "Always",
+    "Failure",
+    "Success"
+   ],
+   "source": "ChoiceEffect.Condition",
+   "kinds": [
+    "EventEffect"
+   ],
+   "required": true
+  },
+  "effectSlot": {
+   "values": [
+    "Main",
+    "Negative",
+    "Positive",
+    "Reward",
+    "Risk",
+    "Secondary"
+   ],
+   "source": "ChoiceEffect.Slot",
+   "kinds": [
+    "EventEffect"
+   ],
+   "required": true
+  },
+  "effectTiming": {
+   "values": [
+    "FutureFights",
+    "Immediate",
+    "NextFight",
+    "Settlement"
+   ],
+   "source": "ChoiceEffect.Timing",
+   "kinds": [
+    "EventEffect"
+   ],
+   "required": true
+  },
+  "effectType": {
+   "values": [
+    "CastBuff",
+    "DefaultSkill",
+    "ModifyBuff",
+    "ModifyDamage",
+    "ModifySingleBuff",
+    "None",
+    "Property",
+    "SkillUse",
+    "TeamProperty"
+   ],
+   "source": "FsBattleSkillParameterData.EffectType",
+   "kinds": [
+    "SkillDefinition"
+   ],
+   "required": true
+  },
+  "eventEffectKind": {
+   "values": [
+    "Damage",
+    "DeferredBuff",
+    "EnemyAdd",
+    "FightInsert",
+    "Hidden",
+    "ItemDrop",
+    "PropertyModify",
+    "SkillGrant",
+    "SkillOffer",
+    "SkillTemplate",
+    "TicketGain"
+   ],
+   "source": "ChoiceEffect.Kind",
+   "kinds": [
+    "EventEffect"
+   ],
+   "required": true
+  },
+  "executionKind": {
+   "values": [
+    "sn_anim",
+    "sn_delay",
+    "sn_effect_skeleton",
+    "sn_effect_world",
+    "sn_missile",
+    "sn_missile_eject",
+    "sn_missile_fx",
+    "sn_move"
+   ],
+   "source": "P10Skill effect node dispatch",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": true
+  },
+  "formulaRounding": {
+   "values": [
+    "Float32FloorThenAdd",
+    "Float32RoundToInt",
+    "Int32Arithmetic"
+   ],
+   "source": "P10Ext.GetParamCalculation",
+   "kinds": [
+    "Formula"
+   ],
+   "required": true
+  },
+  "historyScope": {
+   "values": [
+    "GlobalMembership",
+    "OwnerOrdered",
+    "TeamHostOrdered"
+   ],
+   "source": "SkillHandler.GetAllSkillSelectionId/FsBattleLogic.GetSelectedSkillKeys",
+   "kinds": [
+    "AcquisitionHistory"
+   ],
+   "required": true
+  },
+  "historySelectionType": {
+   "values": [
+    "AllUnitSkill",
+    "ClassSelection",
+    "JobSelection",
+    "None",
+    "SingleUnitSkill",
+    "TeamPropertySkill",
+    "TeamPropertyUpgrade"
+   ],
+   "source": "SkillSelectionData.SSType",
+   "kinds": [
+    "AcquiredSelection"
+   ],
+   "required": true
+  },
+  "logicType": {
+   "values": [
+    "BaseSkill",
+    "CoreSkill",
+    "Default"
+   ],
+   "source": "SkillSelectionData.LogicType",
+   "kinds": [
+    "SelectionDefinition"
+   ],
+   "required": true
+  },
+  "markerBuffType": {
+   "values": [
+    "DMG",
+    "Default",
+    "Dot",
+    "Lighting",
+    "None",
+    "Property",
+    "Trigger"
+   ],
+   "source": "P10Buff_Lighting.BuffType",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": false
+  },
+  "offerObtainType": {
+   "values": [
+    "None",
+    "Personal",
+    "Property",
+    "Team"
+   ],
+   "source": "FsSkillObtainConfig.ObtainType",
+   "kinds": [
+    "EventEffect"
+   ],
+   "required": false
+  },
+  "offerRarity": {
+   "values": [
+    "Common",
+    "Epic",
+    "Good",
+    "Legendary",
+    "Mythic",
+    "Rare"
+   ],
+   "source": "FsP10BattleEventScoutData.Rarity",
+   "kinds": [
+    "EventEffect"
+   ],
+   "required": false
+  },
+  "offerSkillFilter": {
+   "values": [
+    "None",
+    "Ultimate"
+   ],
+   "source": "FsSkillObtainConfig.SkillFilter",
+   "kinds": [
+    "EventEffect"
+   ],
+   "required": false
+  },
+  "offerTeamCategory": {
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "source": "FsSkillObtainConfig.Category",
+   "kinds": [
+    "EventEffect"
+   ],
+   "required": false
+  },
+  "operation": {
+   "values": [
+    "Add",
+    "CounterAdd",
+    "CounterPct",
+    "Cover",
+    "LevelScale",
+    "Pct"
+   ],
+   "source": "FsUnitPropertyModify.OpType",
+   "kinds": [
+    "PropertyOp"
+   ],
+   "required": true
+  },
+  "outcomeDetails": {
+   "values": [
+    "Hidden"
+   ],
+   "source": "EventDecisionAdapters public Scout rule",
+   "kinds": [
+    "EventEffect"
+   ],
+   "required": false
+  },
+  "parameterOutputUnit": {
+   "values": [
+    "HP",
+    "armor",
+    "attack",
+    "boolean",
+    "count",
+    "grid_columns",
+    "integer",
+    "per_mille",
+    "signed_indicator"
+   ],
+   "source": "P10Ext.GetUnitParam return units",
+   "kinds": [
+    "ParameterRef"
+   ],
+   "required": true
+  },
+  "parameterRead": {
+   "values": [
+    "AffectCritRate",
+    "AtkSpdDifferenceBetweenSourceAndTarget",
+    "BadEffectCount",
+    "BadEffectKindCount",
+    "BuffLayersFromSource",
+    "BuffLayersFromSourceAtLeast",
+    "BuffPresentFromSource",
+    "BuffUniqueLayersAnySource",
+    "BuffUniqueLayersAnySourceAtLeast",
+    "CurrentDmgSegmentCount",
+    "DamageIsDot",
+    "DmgCriticalAttackCnt",
+    "GoodEffectCount",
+    "IfDmgCriticalAttack",
+    "IsEnemy01",
+    "IsEnemyPN",
+    "IsFriend01",
+    "IsFriendPN",
+    "LogicDistanceBetweenSourceAndTarget",
+    "ParentDamageTargetBadEffectLayerCount",
+    "ParentDamageTargetBuffLayersFromParentSource",
+    "SourceArmorCurrent",
+    "SourceArmorLevel",
+    "SourceAttackSpeed",
+    "SourceBadEffectCount",
+    "SourceGroupAliveEnemyCountEQ1",
+    "SourceHasArmor",
+    "SourceMagicIncPctGreaterThan40",
+    "SourceMagicIncPctGreaterThan80",
+    "SourcePhysicsIncPctPer30",
+    "SourceSkillDamagePctLessThan50",
+    "TargetBadEffectCountGE3",
+    "TargetBadEffectKindCountGE2",
+    "TargetHasArmor",
+    "TargetHealthGreater50",
+    "TargetHealthPercent",
+    "TeamMagicAttack",
+    "Zero"
+   ],
+   "source": "P10Ext.GetUnitParamDmg/GetUnitParamDefault",
+   "kinds": [
+    "ParameterRef"
+   ],
+   "required": true
+  },
+  "probabilityComparison": {
+   "values": [
+    "LessOrEqual"
+   ],
+   "source": "TriggerActionRule.CheckRule",
+   "kinds": [
+    "TriggerRule"
+   ],
+   "required": false
+  },
+  "property": {
+   "values": [
+    "AccuratePct",
+    "AllDefPct",
+    "AllDmgPct",
+    "Attack",
+    "AttackInterval",
+    "AttackRange",
+    "AttackSpdPct",
+    "CauseHealPct",
+    "CriticalBonusPct",
+    "CriticalPct",
+    "CriticalPctDef",
+    "Defend",
+    "DodgePct",
+    "EffectAccuratePct",
+    "EffectDefPct",
+    "ExpGainPct",
+    "GetHealPct",
+    "HpMax",
+    "Level",
+    "LuckyUpMaxLevel",
+    "LuckyUpOptionCount",
+    "MagicAttack",
+    "MagicDefPct",
+    "MagicDefend",
+    "MagicDmgPct",
+    "MoveSpeed",
+    "MpMax",
+    "MpRecoverRate",
+    "None",
+    "PhysicsDefPct",
+    "PhysicsDmgPct",
+    "Star",
+    "TeamExperience",
+    "TeamLevel",
+    "TeamLucky",
+    "TeamRefreshCount"
+   ],
+   "source": "FsUnitPropertyModify.Property",
+   "kinds": [
+    "PropertyOp"
+   ],
+   "required": true
+  },
+  "propertyLevel": {
+   "values": [
+    "Lv1",
+    "Lv2"
+   ],
+   "source": "FsUnitPropertyModify.Lv",
+   "kinds": [
+    "PropertyOp"
+   ],
+   "required": true
+  },
+  "referenceDomain": {
+   "values": [
+    "buff",
+    "buffGroup",
+    "buffMatch",
+    "buffSourceTag",
+    "buffUnique",
+    "selection",
+    "selectionIdentity",
+    "singleBuffMatch",
+    "skill",
+    "skillCast",
+    "skillGroup",
+    "skillLabel",
+    "skillMatch"
+   ],
+   "source": "Core named identity; key retained only in audit",
+   "kinds": [
+    "ReferenceSet"
+   ],
+   "required": true
+  },
+  "rosterSlot": {
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "source": "ChoiceEffect.Targets; FsComboPoolEntry.TargetCharacterId to original roster; SemanticCandidate.Targets",
+   "kinds": [
+    "RosterTarget"
+   ],
+   "required": true
+  },
+  "rule": {
+   "values": [
+    "Always",
+    "Condition",
+    "Counter",
+    "None",
+    "Probability"
+   ],
+   "source": "TriggerActionRuleConfig.Rule",
+   "kinds": [
+    "TriggerRule"
+   ],
+   "required": true
+  },
+  "selectionMembershipMode": {
+   "values": [
+    "AnyOf"
+   ],
+   "source": "Declared converter branch: P10Ext.ContainsSsKey exact OR stripped SS_; Core comparison: HistoryAndOwnerContract.cs",
+   "kinds": [
+    "SelectionMembershipRule"
+   ],
+   "required": false
+  },
+  "selectionTemplate": {
+   "values": [
+    "CastBuffSkill",
+    "ModifyBuffSkill",
+    "ModifyDmgSkill",
+    "ModifySingleBuffSkill",
+    "NewSkill",
+    "NewSkillGroup",
+    "None",
+    "PropertySkill",
+    "ReplaceSkill",
+    "SkillObtain",
+    "TeamPropertySkill",
+    "TeamPropertyUpgrade"
+   ],
+   "source": "SS_SkillData.TemplateType",
+   "kinds": [
+    "SelectionEffect"
+   ],
+   "required": true
+  },
+  "selectionType": {
+   "values": [
+    "AllUnitSkill",
+    "ClassSelection",
+    "JobSelection",
+    "None",
+    "SingleUnitSkill",
+    "TeamPropertySkill",
+    "TeamPropertyUpgrade"
+   ],
+   "source": "SkillSelectionData.SSType",
+   "kinds": [
+    "SelectionDefinition"
+   ],
+   "required": true
+  },
+  "singleBuffModifier": {
+   "values": [
+    "AddCastPct",
+    "AddEffectAccurate",
+    "AddEffectDefPct",
+    "AddLastTime",
+    "AddLayerDecrease",
+    "AddLayerIncrease",
+    "AddMaxLayerCount",
+    "AddTriggerCount",
+    "AddTriggerInterval",
+    "AddValuePct",
+    "DirectChangeBuffKey",
+    "DirectModifyCastPct",
+    "DirectModifyLastTime",
+    "DirectModifyLayerIncrease",
+    "DirectModifyTriggerCount",
+    "None"
+   ],
+   "source": "FsSingleBuffModifier.ModifierType",
+   "kinds": [
+    "SingleBuffModifier"
+   ],
+   "required": true
+  },
+  "skillType": {
+   "values": [
+    "Attack",
+    "Final",
+    "None",
+    "Passive",
+    "PassiveSkill",
+    "TeamPassive",
+    "TeamPassiveSkill",
+    "WorkSkill"
+   ],
+   "source": "FsBattleSkillParameterData.SkillType",
+   "kinds": [
+    "SkillDefinition"
+   ],
+   "required": true
+  },
+  "targetFilter": {
+   "values": [
+    "Adjacent",
+    "AdjacentNotSelf",
+    "All",
+    "Back",
+    "ConfrontationGroup",
+    "Front",
+    "Neighbour",
+    "NeighbourNotSelf",
+    "None",
+    "RangeInAngle"
+   ],
+   "source": "FsTargetSelector.filterType",
+   "kinds": [
+    "TargetRule"
+   ],
+   "required": true
+  },
+  "targetMain": {
+   "values": [
+    "Default",
+    "None",
+    "ParentInfoSource",
+    "ParentInfoTarget",
+    "Self",
+    "SkillSource"
+   ],
+   "source": "FsTargetSelector.mainType",
+   "kinds": [
+    "TargetRule"
+   ],
+   "required": true
+  },
+  "targetSort": {
+   "values": [
+    "Eject",
+    "HighestAtk",
+    "HighestBleedCount",
+    "HighestHp",
+    "HighestLightingCount",
+    "HighestMagicAtk",
+    "LowestAtk",
+    "LowestHp",
+    "LowestMagicAtk",
+    "MinLogicDistance",
+    "None",
+    "Random"
+   ],
+   "source": "FsTargetSelector.sortType",
+   "kinds": [
+    "TargetRule"
+   ],
+   "required": true
+  },
+  "targetTeam": {
+   "values": [
+    "All",
+    "Enermy",
+    "Friend",
+    "None"
+   ],
+   "source": "FsTargetSelector.targetType",
+   "kinds": [
+    "TargetRule"
+   ],
+   "required": true
+  },
+  "triggerEntry": {
+   "values": [
+    "AdventureSelectDone",
+    "AfterArmor",
+    "AfterCastBuffB3",
+    "AfterCastSkill",
+    "AfterDamageI",
+    "AfterDamageII",
+    "AfterHeal",
+    "AfterSingleBuffAdd",
+    "AfterSingleBuffCheck",
+    "AfterSingleDamage",
+    "AfterUseMp",
+    "ArmorBroken",
+    "BattleEnd",
+    "BattleStart",
+    "BeforeArmor",
+    "BeforeCastBuffB1",
+    "BeforeCastBuffB2",
+    "BeforeCastSkill",
+    "BeforeDamageI",
+    "BeforeDamageII",
+    "BeforeHeal",
+    "BeforeReceiveDamage",
+    "BeforeReceiveHeal",
+    "BeforeSingleBuffAdd",
+    "BeforeSingleBuffCheck",
+    "BeforeSingleDamage",
+    "BeforeUseMp",
+    "ClassSkillSelected",
+    "JobSkillSelected",
+    "None",
+    "PropertySelectionDone",
+    "SinglePropertySelectionDone",
+    "SkillSelectionDone",
+    "ThreeSelectDone",
+    "UnitBeKilled"
+   ],
+   "source": "TriggerConditionData.TriggerEntry",
+   "kinds": [
+    "TriggerCondition"
+   ],
+   "required": true
+  },
+  "triggerSkill": {
+   "values": [
+    "Always",
+    "IsAttackOrFinalSkill",
+    "IsAttackSkill",
+    "IsCharacterBasePassive",
+    "IsCharacterSkill",
+    "IsCharacterSkillPassive",
+    "IsCharacterUpgradePassive",
+    "IsFinalSkill",
+    "IsPassiveSkill",
+    "IsTeamBluePassive",
+    "IsTeamGreenPassive",
+    "IsTeamPassive",
+    "IsTeamRedPassive",
+    "IsTeamYellowPassive",
+    "None",
+    "SkillKeyEquals",
+    "SkillLabelEquals"
+   ],
+   "source": "TriggerConditionorSkill/triggerSkill",
+   "kinds": [
+    "TriggerCondition"
+   ],
+   "required": true
+  },
+  "triggerSpecial": {
+   "values": [
+    "AlwaysTrue",
+    "Armor_IsAtk",
+    "Armor_IsFinal",
+    "Armor_IsPassive",
+    "Armor_IsPositiveGrant",
+    "BattleEnd_WinTeam_Enermy",
+    "BattleEnd_WinTeam_Player",
+    "Buff_IsBadBuff",
+    "Buff_IsBadFromCharacterSkill",
+    "Buff_IsGoodBuff",
+    "Buff_ReapplySameGroup",
+    "Counter_ReachedMax",
+    "DamageAppliedBuffFamily",
+    "DamageHitCountGE3",
+    "DamageHitCountGE5",
+    "DamageSourceTagEquals",
+    "Damage_IsCrit",
+    "Damage_IsDot",
+    "Damage_IsHoly",
+    "Damage_IsMagic",
+    "Damage_IsMiss",
+    "Damage_IsPhysics",
+    "Damage_SourceHoldsBuffFromOwner",
+    "FinalBuffKeyAndUniqueLayerAtMax",
+    "FinalBuffKeyAny",
+    "None",
+    "Selection_Adventure_Risk",
+    "Selection_Class_Blue",
+    "Selection_Class_Green",
+    "Selection_Class_Red",
+    "Selection_Class_Yellow",
+    "Selection_SkillSelection_LuckyUpgrade",
+    "Selection_SkillSelection_Right",
+    "TargetIsStunned",
+    "UseMP_IsRecoverAny",
+    "UseMP_IsRecoverDamage",
+    "UseMP_IsRecoverPositive",
+    "UseMP_IsRecoverSkill",
+    "UseMP_IsRecoverSkillEffect",
+    "UseMP_IsSkillExtraRecover",
+    "UseMP_IsUseSkill"
+   ],
+   "source": "TriggerConditionorSkill/triggerSpecial",
+   "kinds": [
+    "TriggerCondition"
+   ],
+   "required": true
+  },
+  "triggerUnit": {
+   "values": [
+    "All",
+    "EnermyAsSource",
+    "EnermyAsTarget",
+    "FriendAsSource",
+    "FriendAsTarget",
+    "None",
+    "OtherFriendAsSource",
+    "OtherFriendAsTarget",
+    "SelfAsSource",
+    "SelfAsSourceAndFriendAsTarget",
+    "SelfAsTarget"
+   ],
+   "source": "TriggerConditionData.UnitFilter",
+   "kinds": [
+    "TriggerCondition"
+   ],
+   "required": true
+  },
+  "triggerUnitCondition": {
+   "values": [
+    "Always",
+    "DamageSourceHoldsAnyBuff",
+    "HealthFull",
+    "HealthLess50",
+    "NoArmor",
+    "None",
+    "SourceInFrontRow",
+    "TargetInFrontRow"
+   ],
+   "source": "TriggerConditionorSkill/triggerUnitCondition",
+   "kinds": [
+    "TriggerCondition"
+   ],
+   "required": true
+  },
+  "persistentScope": {
+   "values": [
+    "all",
+    "ally",
+    "enemy",
+    "none"
+   ],
+   "source": "FsBattleBuffCacheService.Entry.Scope (0 none / 1 ally / 2 enemy / 3 all)",
+   "kinds": [
+    "EventEffect"
+   ],
+   "required": false
+  }
+ },
+ "numericFields": {
+  "acquisitionEntries": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "Core selection ledger length",
+   "kinds": [
+    "AcquisitionHistory"
+   ],
+   "required": true
+  },
+  "add": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "PassiveInfo.PCAAddAmount",
+   "kinds": [
+    "CounterDefinition"
+   ],
+   "required": true
+  },
+  "addMp": {
+   "unit": "MP",
+   "scale": "signed_log",
+   "source": "FsBattleSkillParameterData.AddMp",
+   "kinds": [
+    "SkillDefinition"
+   ],
+   "required": true
+  },
+  "armorTag.IgnoreSource": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "candidate[0].BulletData.Tags; candidate[0].BulletDataSec.Tags; candidate[0].main.BulletDataSec.Tags; +54 more",
+   "kinds": [
+    "Armor"
+   ],
+   "required": true
+  },
+  "armorTag.IsAtk": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "candidate[0].BulletData.Tags; candidate[0].BulletDataSec.Tags; candidate[0].main.BulletDataSec.Tags; +54 more",
+   "kinds": [
+    "Armor"
+   ],
+   "required": true
+  },
+  "armorTag.IsFinal": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "candidate[0].BulletData.Tags; candidate[0].BulletDataSec.Tags; candidate[0].main.BulletDataSec.Tags; +54 more",
+   "kinds": [
+    "Armor"
+   ],
+   "required": true
+  },
+  "armorTag.IsPassive": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "candidate[0].BulletData.Tags; candidate[0].BulletDataSec.Tags; candidate[0].main.BulletDataSec.Tags; +54 more",
+   "kinds": [
+    "Armor"
+   ],
+   "required": true
+  },
+  "attackSpeedScaled": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10SENode_Delay/P10SENode_PlayAnim.Frame",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "buffCleanable.UnCleanable": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "BuffData.CleanableTag",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": true
+  },
+  "buffFlag.IsBad": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "BuffData.FlagTags",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": true
+  },
+  "buffFlag.IsGood": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "BuffData.FlagTags",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": true
+  },
+  "castPerMille": {
+   "unit": "per_mille",
+   "scale": "per_mille",
+   "source": "BuffData.CastPct",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": true
+  },
+  "coefficientA": {
+   "unit": "formula_raw",
+   "scale": "signed_log",
+   "source": "P10Ext.GetParamCalculation.valueA",
+   "kinds": [
+    "Formula"
+   ],
+   "required": true
+  },
+  "coefficientB": {
+   "unit": "formula_raw",
+   "scale": "signed_log",
+   "source": "P10Ext.GetParamCalculation.valueB",
+   "kinds": [
+    "Formula"
+   ],
+   "required": true
+  },
+  "comboRoundIndex": {
+   "unit": "rounds",
+   "scale": "signed_log",
+   "source": "SemanticDecision.RoundIndex",
+   "kinds": [
+    "ComboDirection"
+   ],
+   "required": false
+  },
+  "comboRoundLimit": {
+   "unit": "rounds",
+   "scale": "signed_log",
+   "source": "SemanticDecision.RoundLimit",
+   "kinds": [
+    "ComboDirection"
+   ],
+   "required": false
+  },
+  "consume": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "PassiveInfo.PCCConsumeAmount",
+   "kinds": [
+    "CounterDefinition"
+   ],
+   "required": true
+  },
+  "cooldown": {
+   "unit": "CoreCooldown",
+   "scale": "signed_log",
+   "source": "FsBattleSkillParameterData.Cooldown",
+   "kinds": [
+    "SkillDefinition"
+   ],
+   "required": true
+  },
+  "costMp": {
+   "unit": "MP",
+   "scale": "signed_log",
+   "source": "FsBattleSkillParameterData.CostMp",
+   "kinds": [
+    "SkillDefinition"
+   ],
+   "required": true
+  },
+  "damageCount": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "P10DamageProp.DmgCnt",
+   "kinds": [
+    "Damage"
+   ],
+   "required": true
+  },
+  "damageLayerFloor": {
+   "unit": "count",
+   "scale": "identity",
+   "source": "P10Buff_DMG.DealDmg ExtraDamageBase",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": false
+  },
+  "damageTag.IgnoreSource": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10DamageProp.Tags",
+   "kinds": [
+    "Damage"
+   ],
+   "required": true
+  },
+  "damageTag.IsCharacterBasePassive": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10DamageProp.Tags",
+   "kinds": [
+    "Damage"
+   ],
+   "required": true
+  },
+  "damageTag.IsCharacterSkillPassive": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10DamageProp.Tags",
+   "kinds": [
+    "Damage"
+   ],
+   "required": true
+  },
+  "damageTag.IsCharacterUpgradePassive": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10DamageProp.Tags",
+   "kinds": [
+    "Damage"
+   ],
+   "required": true
+  },
+  "damageTag.IsDotDamage": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10DamageProp.Tags",
+   "kinds": [
+    "Damage"
+   ],
+   "required": true
+  },
+  "damageTag.IsFinalSkill": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10DamageProp.Tags",
+   "kinds": [
+    "Damage"
+   ],
+   "required": true
+  },
+  "damageTag.IsPassiveSkill": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10DamageProp.Tags",
+   "kinds": [
+    "Damage"
+   ],
+   "required": true
+  },
+  "damageTag.IsSkillAttack": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10DamageProp.Tags",
+   "kinds": [
+    "Damage"
+   ],
+   "required": true
+  },
+  "damageTag.IsTeamBluePassive": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10DamageProp.Tags",
+   "kinds": [
+    "Damage"
+   ],
+   "required": true
+  },
+  "damageTag.IsTeamGreenPassive": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10DamageProp.Tags",
+   "kinds": [
+    "Damage"
+   ],
+   "required": true
+  },
+  "damageTag.IsTeamPassive": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10DamageProp.Tags",
+   "kinds": [
+    "Damage"
+   ],
+   "required": true
+  },
+  "damageTag.IsTeamRedPassive": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10DamageProp.Tags",
+   "kinds": [
+    "Damage"
+   ],
+   "required": true
+  },
+  "damageTag.IsTeamYellowPassive": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10DamageProp.Tags",
+   "kinds": [
+    "Damage"
+   ],
+   "required": true
+  },
+  "delaySeconds": {
+   "unit": "seconds",
+   "scale": "signed_log",
+   "source": "P10MoverData.Delay; P10SENode_Delay/P10SENode_PlayAnim.Frame",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "disable.ArmorBlock": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10BuffDataDisable.DisableFlags; P10Buff_Stun/P10Buff_Taunt.OnAttach/OnDeAttach",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": false
+  },
+  "disable.Break": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10BuffDataDisable.DisableFlags; P10Buff_Stun/P10Buff_Taunt.OnAttach/OnDeAttach",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": false
+  },
+  "disable.Disarm": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10BuffDataDisable.DisableFlags; P10Buff_Stun/P10Buff_Taunt.OnAttach/OnDeAttach",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": false
+  },
+  "disable.HealBlock": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10BuffDataDisable.DisableFlags; P10Buff_Stun/P10Buff_Taunt.OnAttach/OnDeAttach",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": false
+  },
+  "disable.Immobilize": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10BuffDataDisable.DisableFlags; P10Buff_Stun/P10Buff_Taunt.OnAttach/OnDeAttach",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": false
+  },
+  "disable.Root": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10BuffDataDisable.DisableFlags; P10Buff_Stun/P10Buff_Taunt.OnAttach/OnDeAttach",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": false
+  },
+  "disable.Silence": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10BuffDataDisable.DisableFlags; P10Buff_Stun/P10Buff_Taunt.OnAttach/OnDeAttach",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": false
+  },
+  "disable.Stun": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10BuffDataDisable.DisableFlags; P10Buff_Stun/P10Buff_Taunt.OnAttach/OnDeAttach",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": false
+  },
+  "disable.Taunt": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10BuffDataDisable.DisableFlags; P10Buff_Stun/P10Buff_Taunt.OnAttach/OnDeAttach",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": false
+  },
+  "durationRaw": {
+   "unit": "duration_type_dependent",
+   "scale": "signed_log",
+   "source": "BuffData.LastTime",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": true
+  },
+  "emptyPoolMayGrantNothing": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "ScoutReward empty resolved pool",
+   "kinds": [
+    "EventEffect"
+   ],
+   "required": false
+  },
+  "extraValueAddedBeforeLayerMultiply": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10Buff_Property.OnAttach",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": false
+  },
+  "flightArc": {
+   "unit": "ratio",
+   "scale": "signed_log",
+   "source": "FsMissileLogic.Arc",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "flightSideSpin": {
+   "unit": "degrees",
+   "scale": "signed_log",
+   "source": "FsMissileLogic.SideSpin",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "flightSpeed": {
+   "unit": "world_units_per_second",
+   "scale": "signed_log",
+   "source": "FsMissileLogic.Speed",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "formulaInputScale": {
+   "unit": "ratio",
+   "scale": "identity",
+   "source": "P10Ext.GetParamCalculation",
+   "kinds": [
+    "Formula"
+   ],
+   "required": false
+  },
+  "futureFightCount": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "ScoutRisk.Fight/Enemy",
+   "kinds": [
+    "EventEffect"
+   ],
+   "required": false
+  },
+  "historyLayer": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "SkillSelectionData.Layer",
+   "kinds": [
+    "AcquiredSelection"
+   ],
+   "required": true
+  },
+  "honorsTriggerCount": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10Buff_DMG.IsTriggerCountPass",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": false
+  },
+  "initial": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "PassiveInfo.PCAInitialValue",
+   "kinds": [
+    "CounterDefinition"
+   ],
+   "required": true
+  },
+  "instantWhenSpeedNonpositive": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "FsMissileLogic.CalReachTime",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "intervalMs": {
+   "unit": "milliseconds",
+   "scale": "signed_log",
+   "source": "BuffData.TriggerInterval",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": true
+  },
+  "layer": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "SkillSelectionData.Layer",
+   "kinds": [
+    "SelectionDefinition"
+   ],
+   "required": true
+  },
+  "layerDecrease": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "BuffData.LayerDecrease",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": true
+  },
+  "layerIncrease": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "BuffData.LayerIncrease",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": true
+  },
+  "lockTarget": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10SENode_FireMissile.Frame/AimTarget",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "maxLayers": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "BuffData.MaxLayerCount",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": true
+  },
+  "maxNodesPerFrame": {
+   "unit": "count",
+   "scale": "identity",
+   "source": "P10Skill.ProcessNodes",
+   "kinds": [
+    "SkillExecution"
+   ],
+   "required": true
+  },
+  "maximum": {
+   "unit": "count_zero_unbounded",
+   "scale": "signed_log",
+   "source": "PassiveInfo.PCAMaxValue",
+   "kinds": [
+    "CounterDefinition"
+   ],
+   "required": true
+  },
+  "minimum": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "PassiveInfo.PCSMinValue",
+   "kinds": [
+    "CounterDefinition"
+   ],
+   "required": true
+  },
+  "missileCount": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "BulletInfo.Count",
+   "kinds": [
+    "BulletEffect"
+   ],
+   "required": true
+  },
+  "moveBack": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10MoverData.IsBackMover",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "moveCollider": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10MoverData.IsCollider",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "moveMaxSeconds": {
+   "unit": "seconds",
+   "scale": "signed_log",
+   "source": "P10MoverData.MaxTime",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "moveMinSeconds": {
+   "unit": "seconds",
+   "scale": "signed_log",
+   "source": "P10MoverData.MinTime",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "moveMinSpeed": {
+   "unit": "world_units_per_second",
+   "scale": "signed_log",
+   "source": "P10MoverData.MinSpeed",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "movePriority": {
+   "unit": "priority",
+   "scale": "signed_log",
+   "source": "P10MoverData.Priority",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "moveReach": {
+   "unit": "world_units",
+   "scale": "signed_log",
+   "source": "P10MoverData.Reach",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "moveSpeed": {
+   "unit": "world_units_per_second",
+   "scale": "signed_log",
+   "source": "P10MoverData.Speed",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "mpTag.IgnoreSource": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "candidate[0].BulletDataSec.Tags; candidate[0].main.PassiveData.Tags; candidate[0].secondary.PassiveData.Tags; +43 more",
+   "kinds": [
+    "MpChange"
+   ],
+   "required": true
+  },
+  "mpTag.IsAtk": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "candidate[0].BulletDataSec.Tags; candidate[0].main.PassiveData.Tags; candidate[0].secondary.PassiveData.Tags; +43 more",
+   "kinds": [
+    "MpChange"
+   ],
+   "required": true
+  },
+  "mpTag.IsFinal": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "candidate[0].BulletDataSec.Tags; candidate[0].main.PassiveData.Tags; candidate[0].secondary.PassiveData.Tags; +43 more",
+   "kinds": [
+    "MpChange"
+   ],
+   "required": true
+  },
+  "mpTag.IsPassive": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "candidate[0].BulletDataSec.Tags; candidate[0].main.PassiveData.Tags; candidate[0].secondary.PassiveData.Tags; +43 more",
+   "kinds": [
+    "MpChange"
+   ],
+   "required": true
+  },
+  "multiplierPerMille": {
+   "unit": "per_mille",
+   "scale": "per_mille",
+   "source": "P10DamageProp.VarPct; candidate[0].BulletData.ValuePct; candidate[0].BulletDataSec.ValuePct; +99 more",
+   "kinds": [
+    "Armor",
+    "Damage",
+    "MpChange"
+   ],
+   "required": true
+  },
+  "nullSkillPassesFilter": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "TriggerConditionorSkill.DoSkillCheck",
+   "kinds": [
+    "TriggerCondition"
+   ],
+   "required": true
+  },
+  "offerGrantCount": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "ScoutReward public grant count",
+   "kinds": [
+    "EventEffect"
+   ],
+   "required": false
+  },
+  "offerRequestedCount": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "FsSkillObtainConfig.Count",
+   "kinds": [
+    "EventEffect"
+   ],
+   "required": false
+  },
+  "operandPerMille": {
+   "unit": "per_mille",
+   "scale": "per_mille",
+   "source": "FsUnitPropertyModify.Value",
+   "kinds": [
+    "PropertyOp"
+   ],
+   "required": false
+  },
+  "operandRaw": {
+   "unit": "property_operation_raw",
+   "scale": "signed_log",
+   "source": "FsUnitPropertyModify.Value",
+   "kinds": [
+    "PropertyOp"
+   ],
+   "required": false
+  },
+  "originOffsetX": {
+   "unit": "world_units",
+   "scale": "signed_log",
+   "source": "P10SENode_FireMissile.Frame",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "originOffsetY": {
+   "unit": "world_units",
+   "scale": "signed_log",
+   "source": "P10SENode_FireMissile.Frame",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "originOffsetZ": {
+   "unit": "world_units",
+   "scale": "signed_log",
+   "source": "P10SENode_FireMissile.Frame",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "originPreviousTarget": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10SENode_FireMissileEject.Frame",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "parameter.armorHpMultiplier.integer": {
+   "unit": "integer",
+   "scale": "identity",
+   "source": "P10Ext.GetUnitParam/SourceArmorLevel",
+   "kinds": [
+    "ParameterRef"
+   ],
+   "required": false
+  },
+  "parameter.clampMaximum.count": {
+   "unit": "count",
+   "scale": "identity",
+   "source": "P10Ext.GetUnitParam/BadEffectKindCount; P10Ext.GetUnitParam/SourceArmorLevel",
+   "kinds": [
+    "ParameterRef"
+   ],
+   "required": false
+  },
+  "parameter.exclusiveLower.per_mille": {
+   "unit": "per_mille",
+   "scale": "identity",
+   "source": "P10Ext.GetUnitParam/SourceSkillDamagePctLessThan50",
+   "kinds": [
+    "ParameterRef"
+   ],
+   "required": false
+  },
+  "parameter.exclusiveUpper.per_mille": {
+   "unit": "per_mille",
+   "scale": "identity",
+   "source": "P10Ext.GetUnitParam/SourceSkillDamagePctLessThan50",
+   "kinds": [
+    "ParameterRef"
+   ],
+   "required": false
+  },
+  "parameter.includeDamageExtras.boolean": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10Ext.GetUnitParam/SourceMagicIncPctGreaterThan40; P10Ext.GetUnitParam/SourceMagicIncPctGreaterThan80",
+   "kinds": [
+    "ParameterRef"
+   ],
+   "required": false
+  },
+  "parameter.positiveIntegerDivisor.per_mille": {
+   "unit": "per_mille",
+   "scale": "identity",
+   "source": "P10Ext.GetUnitParam/SourcePhysicsIncPctPer30",
+   "kinds": [
+    "ParameterRef"
+   ],
+   "required": false
+  },
+  "parameter.threshold.count": {
+   "unit": "count",
+   "scale": "identity",
+   "source": "P10Ext.GetUnitParam/TargetBadEffectCountGE3; P10Ext.GetUnitParam/TargetBadEffectKindCountGE2; P10Ext.GetUnitParam/TargetBleedCountAnySourceGE5",
+   "kinds": [
+    "ParameterRef"
+   ],
+   "required": false
+  },
+  "parameter.threshold.per_mille": {
+   "unit": "per_mille",
+   "scale": "identity",
+   "source": "P10Ext.GetUnitParam/SourceMagicIncPctGreaterThan40; P10Ext.GetUnitParam/SourceMagicIncPctGreaterThan80",
+   "kinds": [
+    "ParameterRef"
+   ],
+   "required": false
+  },
+  "parameter.threshold.ratio": {
+   "unit": "ratio",
+   "scale": "identity",
+   "source": "P10Ext.GetUnitParam/TargetHealthGreater50",
+   "kinds": [
+    "ParameterRef"
+   ],
+   "required": false
+  },
+  "passiveCounter": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "SkillBase.GetPassiveCounter/Hero HUD",
+   "kinds": [
+    "SkillInstance"
+   ],
+   "required": false
+  },
+  "pcaEnabled": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "PassiveInfo.PCAEnabled",
+   "kinds": [
+    "CounterDefinition"
+   ],
+   "required": true
+  },
+  "pcsEnabled": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "PassiveInfo.PCSEnabled",
+   "kinds": [
+    "CounterDefinition"
+   ],
+   "required": true
+  },
+  "propertyUsesAppliedLayerLedger": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10Buff_Property.OnLayerChanged/OnDeAttach",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": false
+  },
+  "randomLower": {
+   "unit": "integer",
+   "scale": "identity",
+   "source": "TriggerActionRule.CheckRule",
+   "kinds": [
+    "TriggerRule"
+   ],
+   "required": false
+  },
+  "randomUpperExclusive": {
+   "unit": "integer",
+   "scale": "identity",
+   "source": "TriggerActionRule.CheckRule",
+   "kinds": [
+    "TriggerRule"
+   ],
+   "required": false
+  },
+  "recordedAcquisition": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "Core selection ledger",
+   "kinds": [
+    "AcquiredSelection"
+   ],
+   "required": true
+  },
+  "requiresOwnerNotRemoved": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10SENode_FireMissile.MissileCallback",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "requiresTargetNotDead": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10SENode_FireMissile.MissileCallback",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "ruleArgument": {
+   "unit": "rule_dependent_integer",
+   "scale": "signed_log",
+   "source": "TriggerActionRuleConfig.RuleInt1",
+   "kinds": [
+    "TriggerRule"
+   ],
+   "required": true
+  },
+  "secondaryTargetAtCast": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10MissileNodeUtil.ResolveBulletInfo",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "selectCount": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "FsTargetSelector.SelectCount",
+   "kinds": [
+    "TargetRule"
+   ],
+   "required": true
+  },
+  "settlesEffect": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10SENode_FireMissileFx.Frame/ProcessDamage None early return",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "shotsPerTarget": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "P10SENode_FireMissile.Frame/P10SENode_FireMissileEject.Frame",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "skipDamageModifiersAndBuff": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "FsBattleLogic.ProcessDamage/P10PropType.None early return",
+   "kinds": [
+    "NoDamage"
+   ],
+   "required": true
+  },
+  "skipEndWhenPositionedMelee": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10Skill.GetStateNodes",
+   "kinds": [
+    "SkillExecution"
+   ],
+   "required": true
+  },
+  "skipForwardWhenPositionedMelee": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10SENode_Move.Frame",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "startSeconds": {
+   "unit": "seconds",
+   "scale": "signed_log",
+   "source": "P10Skill.OnFlowStateFrame/SkillData.StartTime",
+   "kinds": [
+    "SkillExecution"
+   ],
+   "required": true
+  },
+  "subtract": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "PassiveInfo.PCSSubAmount",
+   "kinds": [
+    "CounterDefinition"
+   ],
+   "required": true
+  },
+  "targetConfigured": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "BulletInfo.HasTargetSelector",
+   "kinds": [
+    "BulletEffect"
+   ],
+   "required": true
+  },
+  "teamProperty": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "FsUnitPropertyModify.IsTeamProperty",
+   "kinds": [
+    "PropertyOp"
+   ],
+   "required": true
+  },
+  "ticketGain": {
+   "unit": "tickets",
+   "scale": "signed_log",
+   "source": "ChoiceEffect.Value",
+   "kinds": [
+    "EventEffect"
+   ],
+   "required": false
+  },
+  "triggerMaxCount": {
+   "unit": "count",
+   "scale": "signed_log",
+   "source": "BuffData.TriggerMaxCount",
+   "kinds": [
+    "BuffDefinition"
+   ],
+   "required": true
+  },
+  "waitForImpact": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10SENode_FireMissileEject.Frame",
+   "kinds": [
+    "ExecutionStep"
+   ],
+   "required": false
+  },
+  "zeroOutsideDamage": {
+   "unit": "boolean",
+   "scale": "identity",
+   "source": "P10Ext.GetUnitParamDefault",
+   "kinds": [
+    "ParameterRef"
+   ],
+   "required": true
+  }
+ },
+ "edgeKinds": [
+  "acquiredSelection",
+  "acquiredSelectionInverse",
+  "acquiresGroup",
+  "acquiresGroupInverse",
+  "action",
+  "actionInverse",
+  "addCondition",
+  "addConditionInverse",
+  "addRule",
+  "addRuleInverse",
+  "addsSkill",
+  "addsSkillInverse",
+  "affectSequence",
+  "affectSequenceInverse",
+  "attachesTo",
+  "attachesToInverse",
+  "buff",
+  "buffInverse",
+  "castEntry",
+  "castEntryInverse",
+  "castsBuff",
+  "castsBuffInverse",
+  "castsSkill",
+  "castsSkillInverse",
+  "condition",
+  "conditionInverse",
+  "conditionedOnComboDirection",
+  "conditionedOnComboDirectionInverse",
+  "conflictsWith",
+  "conflictsWithInverse",
+  "damageSourceTag",
+  "damageSourceTagInverse",
+  "definition",
+  "definitionInverse",
+  "directionTarget",
+  "directionTargetInverse",
+  "effect",
+  "effectInverse",
+  "endSequence",
+  "endSequenceInverse",
+  "eventEffect",
+  "eventEffectInverse",
+  "exclusiveSet",
+  "exclusiveSetInverse",
+  "execution",
+  "executionInverse",
+  "formula",
+  "formulaCounter",
+  "formulaCounterInverse",
+  "formulaInverse",
+  "formulaX",
+  "formulaXInverse",
+  "groupFallback",
+  "groupFallbackInverse",
+  "groupVariant",
+  "groupVariantInverse",
+  "hasSkillLabel",
+  "hasSkillLabelInverse",
+  "impactEffect",
+  "impactEffectInverse",
+  "mainEffect",
+  "mainEffectInverse",
+  "matchesBuff",
+  "matchesBuffInverse",
+  "matchesPickedSelection",
+  "matchesPickedSelectionInverse",
+  "memberOf",
+  "memberOfInverse",
+  "modifier",
+  "modifierInverse",
+  "modifies",
+  "modifiesInverse",
+  "nextExecution",
+  "nextExecutionInverse",
+  "offersComboDirection",
+  "offersComboDirectionInverse",
+  "orderedEffect",
+  "orderedEffectInverse",
+  "parameterBuff",
+  "parameterBuffInverse",
+  "passive",
+  "passiveInverse",
+  "pickedSelection",
+  "pickedSelectionInverse",
+  "property",
+  "propertyInverse",
+  "removesSkill",
+  "removesSkillInverse",
+  "replacesWith",
+  "replacesWithInverse",
+  "requiresAllPickedSelection",
+  "requiresAllPickedSelectionInverse",
+  "requiresSkill",
+  "requiresSkillInverse",
+  "resolvedGroupSkill",
+  "resolvedGroupSkillInverse",
+  "rule",
+  "ruleInverse",
+  "secondaryEffect",
+  "secondaryEffectInverse",
+  "selection",
+  "selectionIdentity",
+  "selectionIdentityInverse",
+  "selectionInverse",
+  "selectionOwner",
+  "selectionOwnerInverse",
+  "skillPredicateRef",
+  "skillPredicateRefInverse",
+  "specialPredicateRef",
+  "specialPredicateRefInverse",
+  "startSequence",
+  "startSequenceInverse",
+  "subtractCondition",
+  "subtractConditionInverse",
+  "subtractRule",
+  "subtractRuleInverse",
+  "target",
+  "targetInverse",
+  "targetsSkill",
+  "targetsSkillInverse",
+  "templateSkill",
+  "templateSkillInverse",
+  "unitPredicateBuff",
+  "unitPredicateBuffInverse",
+  "usesCounter",
+  "usesCounterInverse"
+ ],
+ "edgeFields": {
+  "hasOrdinal": {
+   "unit": "ordinal",
+   "scale": "identity",
+   "source": "MechanismGraphBuilder.AddEdge",
+   "kinds": [
+    "*"
+   ],
+   "required": true
+  },
+  "ordinal": {
+   "unit": "ordinal",
+   "scale": "identity",
+   "source": "MechanismGraphBuilder.AddEdge",
+   "kinds": [
+    "*"
+   ],
+   "required": true
+  }
+ },
+ "groupFields": {
+  "rootInstanceCount": {
+   "unit": "instances",
+   "scale": "identity",
+   "source": "MechanismGraphBuilder.Group",
+   "kinds": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "required": true
+  }
+ },
+ "capacityEvidence": {
+  "kind": "per-decision-measured",
+  "run": "20261203_015219_mechanism_conversion_audit_499dfe",
+  "decisions": 139,
+  "measuredMax": {
+   "nodes": 1087,
+   "edges": 2218,
+   "groups": 1137
+  },
+  "measuredMedian": {
+   "nodes": 645,
+   "edges": 1308,
+   "groups": 671
+  },
+  "capacities": {
+   "nodes": 2048,
+   "edges": 4096,
+   "groups": 2048
+  },
+  "headroom": 1.5,
+  "rule": "capacity = smallest power of two >= 1.5 * max observed per-decision count",
+  "paddingRatioAtCap": {
+   "nodes": 0.3149,
+   "edges": 0.3193,
+   "groups": 0.3276
+  },
+  "requiredRule": "field frozen required for a kind iff present on every node of that kind in every decision containing that kind",
+  "scope": "six frozen stages under the first-decision policy; not a 12-Hero event-closure proof"
+ },
+ "layers": 3
+}

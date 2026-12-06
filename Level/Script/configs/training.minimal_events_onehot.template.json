@@ -1,0 +1,19 @@
+{
+  "obsVersion": "level_minimal_events_v4",
+  "representation": "minimal_events_onehot",
+  "schema": null,
+  "signalAudit": null,
+  "eventVerification": null,
+  "configs": [],
+  "trainSeeds": [],
+  "validationSeeds": [],
+  "testSeeds": [],
+  "device": "cpu",
+  "totalTimesteps": 20000,
+  "skillDamageInput": {"enabled": false, "mode": "strict", "reference": "Docs/Analysis/Skill/Latest/skill_benchmark_reference_v1.json"},
+  "reward": {"enabled": false, "mode": "r1_weighted", "weights": {"normal": 1, "elite": 3, "boss": 10}, "alpha": 1.0, "terminalBonus": 0.0, "gamma": 1.0},
+  "ppo": {
+    "gamma": 1.0
+  },
+  "note": "Template only. Requires real static registry, event verification and independent learning-signal approval artifacts."
+}

@@ -1,0 +1,17 @@
+{
+  "obsVersion": "level_mechanism_v3",
+  "representation": "wide_mechanism",
+  "schema": "",
+  "signalAudit": "",
+  "eventVerification": "",
+  "configs": [],
+  "trainSeeds": [],
+  "validationSeeds": [],
+  "testSeeds": [],
+  "totalTimesteps": 20000,
+  "ppo": {
+    "gamma": 1.0
+  },
+  "device": "cpu",
+  "note": "Not training-ready: supply frozen schema, real event verification and independent signal confirmation. Wide mechanism source audit is incomplete."
+}

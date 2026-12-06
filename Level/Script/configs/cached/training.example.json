@@ -1,0 +1,13 @@
+{
+  "configs": ["Research/Level/Script/configs/cached/stage_120113_smoke.json"],
+  "schema": "out/BattleLab/level_challenge/results/_local/REPLACE_WITH_AUDIT_RUN/analysis/schema.json",
+  "signalAudit": "out/BattleLab/level_challenge/results/_local/REPLACE_WITH_AUDIT_RUN/analysis/signal_audit.json",
+  "seed": 20261127,
+  "trainSeeds": [31001, 31002, 31003, 31004, 31005],
+  "validationSeeds": [41001, 41002],
+  "testSeeds": [51001, 51002],
+  "device": "cpu",
+  "totalTimesteps": 20000,
+  "ppo": {"learning_rate": 0.0003, "n_steps": 1024, "batch_size": 128, "n_epochs": 4,
+          "gamma": 1.0, "gae_lambda": 0.95, "clip_range": 0.2, "ent_coef": 0.01, "max_grad_norm": 0.5}
+}

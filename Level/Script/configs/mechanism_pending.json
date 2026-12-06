@@ -1,0 +1,54 @@
+{
+ "version": "mechanism_pending_v1",
+ "note": "All six check ids are mandatory and unique. Allowed status: open, blocked, verified. Verified requires an evidence summary and evidenceArtifact {path, sha256}; the pinned mechanism_evidence_v1 JSON must match checkId, PASS and schemaSha256, and pin nonempty inputs and artifacts. File provenance is checked, not scientific sufficiency; runtime/event/signal gates remain separate. See Specs/12_P0门禁加固与1024参数实现记录.md.",
+ "checks": [
+  {
+   "id": "fieldCoverage",
+   "code": "MechanismGateOpen:fieldCoverage",
+   "status": "open",
+   "title": "12 Hero / six-stage reachable field closure",
+   "evidence": "Observed-to-frozen containment is machine-checked by the gate, but the observed registry still comes from an inventory superset, not a certified 12-Hero event closure (inventoryScope in the audit run).",
+   "countSource": "out/BattleLab/level_challenge/results/_local/20261202_220142_mechanism_conversion_audit_66deb5/analysis/result.json#inventoryScope"
+  },
+  {
+   "id": "runtimeVisibility",
+   "code": "MechanismGateOpen:runtimeVisibility",
+   "status": "open",
+   "title": "Runtime counter/history visibility evidence",
+   "evidence": "Counter export depends on HeroHud visibility; retained/removed roster instances and team-host history still lack a player-visible proof, so MissingRuntimeState blocks stay.",
+   "countSource": "MechanismPublicState.Counter / MechanismSnapshotBuilder team[] walk"
+  },
+  {
+   "id": "historyAndEligibility",
+   "code": "MechanismGateOpen:historyAndEligibility",
+   "status": "open",
+   "title": "Acquisition history and eligibility aliases",
+   "evidence": "Owner-ordered history and global membership are exported, but team-host acquisition and the SS_/host alias set used by eligibility and conflict matching are still unbound.",
+   "countSource": "diagnostics.EligibilitySemanticsPending = 249, AcquisitionSemanticsPending tracked per decision"
+  },
+  {
+   "id": "groupBinding",
+   "code": "MechanismGateOpen:groupBinding",
+   "status": "open",
+   "title": "Skill group owner binding",
+   "evidence": "SkillGroupDefinition without an owner context falls back to the group default and lists variants as audit closure only.",
+   "countSource": "diagnostics.GroupBindingPending = 48"
+  },
+  {
+   "id": "coreEffectVerification",
+   "code": "MechanismGateOpen:coreEffectVerification",
+   "status": "open",
+   "title": "Independent Core effect oracle",
+   "evidence": "No per-effect expected-value oracle exists yet; conversion correctness is asserted by construction, not by comparing against Core settlement.",
+   "countSource": "Specs/10 section 4 item 4"
+  },
+  {
+   "id": "capacityProof",
+   "code": "MechanismGateOpen:capacityProof",
+   "status": "open",
+   "title": "Capacity upper bound",
+   "evidence": "Capacities are now derived from 139 measured per-decision occupancies (configs/mechanism_capacity.json: max nodes 1207 / edges 2672 / groups 1251, capacity 2048/4096/2048 at 1.5x headroom). Still open because the measurement covers six stages under the first-decision policy, not every reachable 12-Hero branch.",
+   "countSource": "configs/mechanism_capacity.json"
+  }
+ ]
+}

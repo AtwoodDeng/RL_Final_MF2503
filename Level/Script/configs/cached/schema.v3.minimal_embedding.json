@@ -1,0 +1,12 @@
+{
+  "representation": "minimal_embedding",
+  "routingMode": "mixed",
+  "fallbackReasons": [
+    "scout_state",
+    "missing_real_rarity",
+    "non_percent_property",
+    "unsupported_property",
+    "incompatible_modifiers",
+    "non_property_effect"
+  ]
+}
