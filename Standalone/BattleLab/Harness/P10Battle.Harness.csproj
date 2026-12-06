@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>P10Battle.Harness</AssemblyName>
+    <RootNamespace>P10Battle.Harness</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Framework/P10Framework.csproj" />
+    <ProjectReference Include="../Core/P10Battle.Core.csproj" />
+  </ItemGroup>
+</Project>

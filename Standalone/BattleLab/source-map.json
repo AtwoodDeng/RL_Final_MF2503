@@ -1,0 +1,2396 @@
+{
+  "format": 1,
+  "description": "Build-source snapshot only; no runtime data or experiment results",
+  "files": [
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/DataStruct/TypeNamePair.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/DataStruct/TypeNamePair.cs",
+      "sha256": "0db6f1783f4b05bb62debed7b37716170dceb72934a6cdda3f3555263f839a54"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/EventPool/BaseEventArgs.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/EventPool/BaseEventArgs.cs",
+      "sha256": "1c02c3f276df93e93ebe37251f98e9c23e19c3f754242ada15bccf601f89a0c3"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/EventPool/EventPool.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/EventPool/EventPool.cs",
+      "sha256": "95382e0e14392fe96d34c345e648399c15707e7346b782e5801ede48c05cd95b"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/EventPool/EventPool.Event.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/EventPool/EventPool.Event.cs",
+      "sha256": "83522aee4f7bb2e845a371c760e38fb247c825355ecfed2f48333b81c3d1950a"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/EventPool/EventPoolMode.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/EventPool/EventPoolMode.cs",
+      "sha256": "f326efacdb2dd5c67db9ed2c0f7170c5d77fd00f392c29c1bb2873efe841975f"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/GameFrameworkAction.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/GameFrameworkAction.cs",
+      "sha256": "1af06f059cde8fd58ac8aa6640b7174918da938454aec521bab07527a7f8aced"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/GameFrameworkEntry.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/GameFrameworkEntry.cs",
+      "sha256": "fff22fe5e9277d82734630458952ead2fe7d5b6f19aaad3cb418c1d8f60cada3"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/GameFrameworkEventArgs.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/GameFrameworkEventArgs.cs",
+      "sha256": "ddbecef082c554ef746bd08cc9142df7c38adcc1a3d70eb048580edf21693178"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/GameFrameworkException.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/GameFrameworkException.cs",
+      "sha256": "eba7189eca6ba75ae390c763253b7ac17f97d57b23e8e74787f8d7640119ae57"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/GameFrameworkFunc.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/GameFrameworkFunc.cs",
+      "sha256": "ca107b9fc401161144044a03fc1cf3d61d31b15a8a2d5f4447defb5bb75ceaa5"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/GameFrameworkGuard.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/GameFrameworkGuard.cs",
+      "sha256": "26e0c9d950db7708152795abb2d5958636e30dd6fbeaecdddfd317a1cd7daed4"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/GameFrameworkLinkedList.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/GameFrameworkLinkedList.cs",
+      "sha256": "48da6a86d92779209c10c4062c64071626b5a43855929bfe1d882b870500e781"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/GameFrameworkLinkedListRange.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/GameFrameworkLinkedListRange.cs",
+      "sha256": "db4df30ffa7aa1b23bcd76febef3059ffeffbc61c7dd9f58fc9466cc1ac6ad36"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/GameFrameworkModule.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/GameFrameworkModule.cs",
+      "sha256": "95a41439c0e6f52d640433bf876f0d23e0de8581b59feec636e1a6f77db3cfae"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/GameFrameworkMultiDictionary.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/GameFrameworkMultiDictionary.cs",
+      "sha256": "ddce30ae7bf04bb849573c881ea7c8b97ad1d819f03933393247387a9c74b025"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/GameFrameworkSerializer.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/GameFrameworkSerializer.cs",
+      "sha256": "a863c85e1e668cbb1b0fa865947613f06311cb82922f46d9586b74b0e98419c7"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/Log/GameFrameworkLog.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/Log/GameFrameworkLog.cs",
+      "sha256": "9036b5c131bc488bef2c68a93b1b76fd47cf30c56ace2395150bca7fb0d29770"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/Log/GameFrameworkLog.ILogHelper.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/Log/GameFrameworkLog.ILogHelper.cs",
+      "sha256": "78af016e15014f8b2127caec701fa62361041df590d517b35e7ddce5bc837cae"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/Log/GameFrameworkLogLevel.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/Log/GameFrameworkLogLevel.cs",
+      "sha256": "708b1d7d44c91c9c79c414f121cba4a877441e6bfd6282902894d483867bb773"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/ReferencePool/IReference.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/ReferencePool/IReference.cs",
+      "sha256": "11ca0c0835c904ab6edb94c76e63dd39e586990fac32911e9fbb971ea0024c62"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/ReferencePool/ReferencePool.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/ReferencePool/ReferencePool.cs",
+      "sha256": "edb7a4f79ca7583f18bd5b0f3cc4b79ca6baa08bc56c64678b1a81acf2947596"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/ReferencePool/ReferencePool.ReferenceCollection.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/ReferencePool/ReferencePool.ReferenceCollection.cs",
+      "sha256": "02d3842c4ecd3316e808e119a07d5f7059b7068defeeec40c9f721112d979a87"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/ReferencePool/ReferencePoolInfo.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/ReferencePool/ReferencePoolInfo.cs",
+      "sha256": "088328c8e5506a49a2a956691a449d20008cba6648e2347922923925ede696ce"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/TaskPool/ITaskAgent.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/TaskPool/ITaskAgent.cs",
+      "sha256": "8261cbf04b6b1c3997da2f4677a0ea55d857469f1f50d42e906e634e7fb42023"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/TaskPool/StartTaskStatus.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/TaskPool/StartTaskStatus.cs",
+      "sha256": "c6ae3f10de94d69b03b7af2956971979170192ce462d9ae4066ab954e160577f"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/TaskPool/TaskBase.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/TaskPool/TaskBase.cs",
+      "sha256": "5a535c248c425d0e7d28f5c22bf58df15e917a14451d134c2e537b3c76987e71"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/TaskPool/TaskInfo.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/TaskPool/TaskInfo.cs",
+      "sha256": "54b583da81140fafeddb2800d53d88a1ab3d5534f992934a479c594c1e6b7489"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/TaskPool/TaskPool.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/TaskPool/TaskPool.cs",
+      "sha256": "dd9875cb710b4fb39580bfc9b37b63270b8530254fbaf92aad463505fca5088c"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/TaskPool/TaskStatus.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/TaskPool/TaskStatus.cs",
+      "sha256": "0a211d5e4d7462213a382ecb42fd129805a75728f5cf42cc3792384b56fd2469"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/Variable/GenericVariable.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/Variable/GenericVariable.cs",
+      "sha256": "ef053b089053f5b0e781b68932c61d76387722e2543be52a1e6f2d44a7a16b75"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/Variable/Variable.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/Variable/Variable.cs",
+      "sha256": "2edf99a37f6ed7778ddfccfbc6acb6832b4fba328959b49cce16151d8a6449b7"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/Version/Version.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/Version/Version.cs",
+      "sha256": "dc3b25817fad838f932ed260b94a0707b4905fceefb0370696fe8114ffc95f41"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Base/Version/Version.IVersionHelper.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Base/Version/Version.IVersionHelper.cs",
+      "sha256": "27a3f4ed19ebba608a9790f845328fdcf8a3a025224417b7290d5e21edf7d7bd"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Data/Constant.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Data/Constant.cs",
+      "sha256": "ec01730a1b7f79cfa9739030bfdd854448a71b1a21653cd83e43b18ec7d14695"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Data/Data.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Data/Data.cs",
+      "sha256": "a5fcf0211bd5ef8cebcee9de34c3e2b6f10c732f3d938632b8c46e2512142670"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Data/DataInfo.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Data/DataInfo.cs",
+      "sha256": "75a6a5decf8b3d12fb3d650c41e6fa39a5d59ba86e66e8885f8b131e6806298a"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Data/DataManager.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Data/DataManager.cs",
+      "sha256": "623b6e488ef964d26ea817851cf4b074c38634d856a51398a8210c7141c85a0e"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Data/DataManager.DataStatus.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Data/DataManager.DataStatus.cs",
+      "sha256": "450002ca056ddae8478cc6374f713cd7d5cf61ba5049e5d27c017518315ee388"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Data/IData.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Data/IData.cs",
+      "sha256": "3f65a0030c6e511f27a0e363656948a64a819bf63bf6dc08d930d945ad1b04d6"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Data/IDataManager.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Data/IDataManager.cs",
+      "sha256": "c2028b9b5cdd94dd5610fd0bde847ff099bd8886649537a1f06ba829521b6437"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/DataTable/IDataRow.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/DataTable/IDataRow.cs",
+      "sha256": "c07347f1c02f0cff8ac96b8dc382ff78979816f563c0bdb523a8e9019ec5f827"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/DataTable/IDataTable.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/DataTable/IDataTable.cs",
+      "sha256": "99e88ad943de4edf2e1b2c49a9709d13f1e43d1cf206e6f43e5c5f960197a4f5"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Event/EventManager.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Event/EventManager.cs",
+      "sha256": "e8e8e8c54d7df2296c791592e50eb670a7b7cc013d0dbe3ba6fd138d0b6d60ce"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Event/GameEventArgs.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Event/GameEventArgs.cs",
+      "sha256": "960c942395c08152552cdb72393531b7b26e85f9609b1e107c845ecf6d8bd08a"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Event/IEventManager.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Event/IEventManager.cs",
+      "sha256": "94acbaf01cc94ecbdad890e0823761ca84bb34c5cd897fb9b3d0edb41d0e258c"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Fsm/Fsm.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Fsm/Fsm.cs",
+      "sha256": "7b01bf30d19264c127d8495a08444eac4bca707dac69ef4009da247e5a7be320"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Fsm/FsmBase.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Fsm/FsmBase.cs",
+      "sha256": "89512c7cb333e92e0297447246e036a00f1115ce54508809c1d42c03a2d41e4f"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Fsm/FsmManager.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Fsm/FsmManager.cs",
+      "sha256": "d4fcef78a29d49a2d1c851acae3dbbcefd97e452511febd3d59dac7a72ec4c3c"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Fsm/FsmState.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Fsm/FsmState.cs",
+      "sha256": "8c375bc95ff4d53761a0858afa354ba8e2a6dd8e25602b5dfe50623b63602ad1"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Fsm/IFsm.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Fsm/IFsm.cs",
+      "sha256": "1ba2499f51ce0b220c7092b02029c023ded01c2ce955276a6caeda628c09e8a0"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Fsm/IFsmManager.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Fsm/IFsmManager.cs",
+      "sha256": "0251ea025bb06a907657be0f9ee4d1147ce6800610b5fc880059836ec8532356"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Networks/NetUtilitys/ObjectExtension.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Networks/NetUtilitys/ObjectExtension.cs",
+      "sha256": "14111172486a6ceaff4b2ec77d32c3414c87dccf9b3f6131c5850fb29ba7a773"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Utility/Utility.Assembly.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Utility/Utility.Assembly.cs",
+      "sha256": "f0b086f648187f99ee8029e8685aa30deb9f482eaf979b115cc0859e1cc68d11"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Utility/Utility.Compression.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Utility/Utility.Compression.cs",
+      "sha256": "f80092d620174a2651da8021c227ceb69778014df745fc5a34b2d95b0492f7cb"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Utility/Utility.Compression.ICompressionHelper.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Utility/Utility.Compression.ICompressionHelper.cs",
+      "sha256": "b58221a6866e3a215743ac37c007704c0ec0476d3ea00eecb437b4d2e18e530c"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Utility/Utility.Converter.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Utility/Utility.Converter.cs",
+      "sha256": "1f50e797f30391f14821bacfc812e2c4b165c602091c0b55a4cbf270799713bf"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Utility/Utility.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Utility/Utility.cs",
+      "sha256": "3d56a88ffca71bf8c2cec42431595af6e179871025c2019f89dcafe2c696438f"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Utility/Utility.Encryption.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Utility/Utility.Encryption.cs",
+      "sha256": "3d6e7dbb4e9598ee42aed201d70379d832e6146ca0a0912b1d5bb5c703d6c553"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Utility/Utility.Json.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Utility/Utility.Json.cs",
+      "sha256": "c17bc6aed418dc2ac64c2b3192bc90cc4547bafa2b1a34dcd1e30c642cf81535"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Utility/Utility.Json.IJsonHelper.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Utility/Utility.Json.IJsonHelper.cs",
+      "sha256": "00a295e938d6b1ff21106da7aee18297591ea0c2510ce039a51d1a5310021d67"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Utility/Utility.Marshal.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Utility/Utility.Marshal.cs",
+      "sha256": "1b78e9cfd026aee50ac37061eae6d002b53181fef30a85ddc142aa99faf2d5c2"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Utility/Utility.Path.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Utility/Utility.Path.cs",
+      "sha256": "298889cdcaac764f7e3c5f2239267f0e6adc6951698da1ae9f9e5436f20b4b14"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Utility/Utility.Random.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Utility/Utility.Random.cs",
+      "sha256": "5b6cabaf319484de3d78f92471809ca45035e3d1725699a02a55539b83b0acfe"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Utility/Utility.Text.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Utility/Utility.Text.cs",
+      "sha256": "f954d3fffba6c68572bbd329f964a90b196b3470d13a05aa825bc9fd16b4d575"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Utility/Utility.Text.ITextHelper.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Utility/Utility.Text.ITextHelper.cs",
+      "sha256": "33ea2046138adc78c89f8ef35590250d2209d4b4cceb3755cd2cf1bed9be76ac"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Utility/Utility.Verifier.Crc32.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Utility/Utility.Verifier.Crc32.cs",
+      "sha256": "a897b7c214c2160a90fc05412d7295e4005c6632f0b406cf1aa66a9a408f968b"
+    },
+    {
+      "source": "Assets/GameFramework/Core/GameFramework/Utility/Utility.Verifier.cs",
+      "file": "Framework/Source/Assets/GameFramework/Core/GameFramework/Utility/Utility.Verifier.cs",
+      "sha256": "d7f8e0d55651987e4f44058ff8ddd82264acb73070fcc2cd2c8e0d97b346f56b"
+    },
+    {
+      "source": "Assets/GameFramework/Scripts/Runtime/DataTable/DataRowBase.cs",
+      "file": "Framework/Source/Assets/GameFramework/Scripts/Runtime/DataTable/DataRowBase.cs",
+      "sha256": "d4d287a6485d0f036e996811a36a86b15d6cfc2514f7301d678f0bcb891b77a4"
+    },
+    {
+      "source": "Assets/GameFramework/Scripts/Runtime/Utility/BinaryExtension.cs",
+      "file": "Framework/Source/Assets/GameFramework/Scripts/Runtime/Utility/BinaryExtension.cs",
+      "sha256": "b3d4762b9bd9da973bd7d02cc555adbfabdda272d7bb2e06aa79bbaa49e2daa9"
+    },
+    {
+      "source": "Assets/GameFramework/Scripts/Runtime/Utility/Log.cs",
+      "file": "Framework/Source/Assets/GameFramework/Scripts/Runtime/Utility/Log.cs",
+      "sha256": "9f7a459f6e64a064aecb18e2c74942a30e060ecf4cf52054aca91175d45a343a"
+    },
+    {
+      "source": "Assets/GameFramework/Scripts/Runtime/Variable/VarBoolean.cs",
+      "file": "Framework/Source/Assets/GameFramework/Scripts/Runtime/Variable/VarBoolean.cs",
+      "sha256": "49d1be48458c96a0cebba42d27cbe72680b47aad5c7468f6c89434a648e0c6e6"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/BinaryReaderExtension.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/BinaryReaderExtension.cs",
+      "sha256": "66ab6265521c79d36c7e37349092b99067f0be0d2688fe49f1013d652270964e"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRAct1001.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRAct1001.cs",
+      "sha256": "468892b137a782a8e5276749e156a840524fbcdf081366aeebeb66ef441e694e"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRActivity.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRActivity.cs",
+      "sha256": "d283a90cf596c84333fc8eabe9303cbb2a1afe4db3b8c4b952a0c26738d9cb3e"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRAssetPathPoolParam.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRAssetPathPoolParam.cs",
+      "sha256": "d25503648f7d68960f4846a2d43e2be0bfbd517ea1a2e868034f0ec63f0ecc8d"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRAttrGroup.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRAttrGroup.cs",
+      "sha256": "ec9cdab61181c1459d49200abe958855fedf488265f388ce99f9e29ec54f509c"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRBattleEvent.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRBattleEvent.cs",
+      "sha256": "86db0cf701ae91e6713f2acb64c9e168d196b9cde1af3a41dde9bca266eb108c"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRBattleGroup.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRBattleGroup.cs",
+      "sha256": "af0a34397e6d1ebf22d910e99afa5a48381e0237e52e2bfd75f69ce6056cb7c9"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRBattleTrigger.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRBattleTrigger.cs",
+      "sha256": "8967720a74eecebf0ce4f865277515faca0202fad9ab0bdd0106f64500127684"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRBigMapLevel.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRBigMapLevel.cs",
+      "sha256": "ba2c18802d0ba20ad698945227cffb46b11747dbdf900a4a6d30a9fe799b57be"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRBoxEvent.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRBoxEvent.cs",
+      "sha256": "3aa008a5eb4b69c1b0049eca2482d516914065a53e7996ad75f4d0dc6df01ab0"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRBoxGroup.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRBoxGroup.cs",
+      "sha256": "55a5d45d1191dfa52eecf9160c52f6a2d08db80fdd52f8e8e266cafc544eb9eb"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRBuilding.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRBuilding.cs",
+      "sha256": "6a32bc52b54cb23d485e11fe489aa3b8db058fe265fad0ca24adfddc0127d602"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRBuildingFacilities.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRBuildingFacilities.cs",
+      "sha256": "e480d67e30ada5bf6f20d554c62dcce8d2e4c7ebbdc9569c93f44a3bef93ea95"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRConstants.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRConstants.cs",
+      "sha256": "0d2ac61907c52cc6f7badf2b50ca8613b77b2cbb41f21e2209d9f927af7aace4"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRCreateBuildingNum.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRCreateBuildingNum.cs",
+      "sha256": "4a70c81f897ca0daffc25d68756d7ba96d3f99b9212dc59df94a5a2747809dc4"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRDamageGroup.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRDamageGroup.cs",
+      "sha256": "7ebc0502ed200bba5c9c59ab992498833667fbf569db131f149447ad16c44ae6"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRDrop.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRDrop.cs",
+      "sha256": "2c2d2078e59eb6918312a49d3a000214f5ff84ad365247b4e582eb7ca763981f"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DREquipment.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DREquipment.cs",
+      "sha256": "b4dd7e19bdbd10ca381460028a3ac9d07ab4abc0756ccc9a5cdd5122f682d565"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DREquipmentEnhance.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DREquipmentEnhance.cs",
+      "sha256": "624907f8b8b2d19e5d5b67775d81d88d1451f60c959bc806bc30ce885d2be9c9"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DREquipmentSet.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DREquipmentSet.cs",
+      "sha256": "364976015ed5ed32a7fca503c98407d5673a40ffdbf9bcee44f443934c12a3cb"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DREquipmentSetEffect.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DREquipmentSetEffect.cs",
+      "sha256": "db14d90bad77c501008e23387427e88315df5083b883923a5dbbf73597d423a6"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DREventCollision.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DREventCollision.cs",
+      "sha256": "49d3c4c74a821655c21834e2ec0ccaa13a00b782f55f49cf8eb37d4ccaa6cdc1"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DREventGroup.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DREventGroup.cs",
+      "sha256": "68272193e50de93e7619dd270a796e61aa8ecea5cdfad1cb893e27103c83d45c"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRGrowthTask7.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRGrowthTask7.cs",
+      "sha256": "382f86e3410c072cd2c32f27722c1ef66e6cda11835e7a8be4d2a7961c16603c"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRGrowthTask7Reward.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRGrowthTask7Reward.cs",
+      "sha256": "7d53f4bb640d9e71580b281e2020d4c3b213b3c1b55d42cc2f3c883abce52ecf"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRGuide.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRGuide.cs",
+      "sha256": "3390486c68093dc3832a1ea6d3bbf751e690fd106672ad3ae5fea1899bdd98f6"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRGuideUI.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRGuideUI.cs",
+      "sha256": "b690f34287027fb65cf8f017f1384aadce2653ff59106988026a5ef680c143cf"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRHero.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRHero.cs",
+      "sha256": "567903ea76243d0dd16949424ec056129270eca15ddfe548366ff4dccb575c08"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRHeroCamp.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRHeroCamp.cs",
+      "sha256": "6895559bdcd5394ca87cd698dc57afb2673cd06b2a8f2447ac92740993513eba"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRHeroCareer.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRHeroCareer.cs",
+      "sha256": "cb2e1d7a142726e54ba788810c3cd48c9da2452bb6c7db8559276ccbd5058609"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRHeroLvUp.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRHeroLvUp.cs",
+      "sha256": "c66b1f885fe9d448442e95ee0906d21195110aa4dec97245c7d19b95c4588dc8"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRHeroProperty.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRHeroProperty.cs",
+      "sha256": "2f975e1c4623599f185a694d3c4da82ef1929c5bd3dc290893c069b0044219cf"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRHeroSay.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRHeroSay.cs",
+      "sha256": "7834ab8dcf5e9c9e0b420fa534d9fa6ae51fa54b0fb6033c84e5fc54ad26752b"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRHeroStarSkill.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRHeroStarSkill.cs",
+      "sha256": "a7e2ce2f2aedcd6ebeea93365ab4825a87dfef30340e0238f41b3e8a254d4fa8"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRHeroStarUp.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRHeroStarUp.cs",
+      "sha256": "b31bff3d87bba93a99588283b297a7901185cd3755d99b39b8d2a787218d62f5"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRItem.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRItem.cs",
+      "sha256": "20dadb8c975e6d97b659429adbc90f7eb78ccaea8cec77df57db168fea4b6d57"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRItemHeroExchange.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRItemHeroExchange.cs",
+      "sha256": "91b0f8aed3cca749b5f108e9c9bda5b6f53c6b2a5940af6803e67feb396330b4"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRItemQuality.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRItemQuality.cs",
+      "sha256": "3e75a699b66072d3192e9fc721ff8898e5d6d97886035a987a3a893e62ab0431"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRLanguage.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRLanguage.cs",
+      "sha256": "71afd4ccfd77872f30cec9d840c29cf03b19b49aaab1fde7e2cb281facd3795a"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRLevelMonster.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRLevelMonster.cs",
+      "sha256": "e12c330a79803f582b3a499ea16b1b7a80d7aaf62356072e5aa57c46930eae15"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRMail.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRMail.cs",
+      "sha256": "6f9bda10e888009189b49794d0fdecf0dc724a09008b8173bc3ee37daec52657"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRMainScene.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRMainScene.cs",
+      "sha256": "ea9d4e5ef78ee8ee37df94911eed421ec80f77d9d700d7c89ee1cfd091a20767"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRMapCopyBigLevel.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRMapCopyBigLevel.cs",
+      "sha256": "fc3e03d7e7543953b08763bc0042df0e01f0e58befac61a9ee47cc373274f659"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRMapCopySmallLevel.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRMapCopySmallLevel.cs",
+      "sha256": "9da318ce08b2b81a2596de86c276ae47b33a081a7b9d07f7d2e333a4d0e5b387"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRMapLevel.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRMapLevel.cs",
+      "sha256": "4c3fd56935061168b87b4e58cd876ad55370020cd70ad931afb3a13186467dbe"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRMission.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRMission.cs",
+      "sha256": "bfe41425aa2a6fc4b14a36e00efa4b60092515dfa297bc3da2ab4d2d0ffcb045"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRMissionChapter.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRMissionChapter.cs",
+      "sha256": "79598f266bba44a43b80cf2e565557e9d3b8a68bd995a0cacac6195892152464"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRMonsterAttrGroup.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRMonsterAttrGroup.cs",
+      "sha256": "10587cb838a67e89824527b6fdf5ea8eaf002fb459c6e5ddb3bc53f6cdb1a4f1"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRMusic.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRMusic.cs",
+      "sha256": "93ee8c26608524a7a8cca954c1a5f1efbe1c230582e4ae03c3382662eed552b2"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DROrder.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DROrder.cs",
+      "sha256": "5a5e048a262cc71c352defa60f5c260e90b051f43e303def460c4727579b2685"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DROrderLevel.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DROrderLevel.cs",
+      "sha256": "6b56977003f0653d211f1e6a7b9ffe43639bee8aef0643eb4af1201537259be6"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleAdventure.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleAdventure.cs",
+      "sha256": "05c95aafc8c5a1389b5ba255bd2d96c4696b83bf72ec7a5ccd3f82fd420d5055"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleBuff.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleBuff.cs",
+      "sha256": "ed12f2ab71cbb12ea19ed5638e5d6ffb088be34a82b1dd9dff549c84e4f3bc0b"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleClassSelection.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleClassSelection.cs",
+      "sha256": "4eceeb22791adbf9e64e2567c458b53222c8095e1feadcaee3df3b0aba85b27b"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleEvent.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleEvent.cs",
+      "sha256": "f4564f71a826e79e5d320f6ef71d79efec691e57a0108e47076a1a12e5214a9a"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleEventAdventure.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleEventAdventure.cs",
+      "sha256": "05e899fc33bb86c2807e37cbe12ade9ed5081a5faa60ca96a953ccc6525793db"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleEventCombo.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleEventCombo.cs",
+      "sha256": "ca9c9a3c487f6af2efcdf1c829998ba108d97ed70b5e79e2a22748ac80e400c6"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleEventFight.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleEventFight.cs",
+      "sha256": "3e1aaffdee6bfa4c05135c8677d13697b1582d09fce3e5183e30f1b2003f1d1a"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleEventLoot.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleEventLoot.cs",
+      "sha256": "a2f53bfc16f9899c2efc9dbb744c48f269929eb8483be224542d4b9f36ad1532"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleEventMining.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleEventMining.cs",
+      "sha256": "5fefb85cf19eb75ff198ffe852481e76feae2cf4e48ed4caa671851160145168"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleEventPact.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleEventPact.cs",
+      "sha256": "92a0c1ecbcd78c1ecba7210744115697205e3a4747828d7b8aac1a3f4adf2527"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleEventScout.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleEventScout.cs",
+      "sha256": "d54554e85b4735d8c014bdef16bda4330e5dfa5ec74a1884dfd1b7bb3d021b01"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleEventStat.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleEventStat.cs",
+      "sha256": "f56893440fa2a3a57af1e47023ae2c1be18238899e9bd7dd619b3c67c614870b"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleExp.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleExp.cs",
+      "sha256": "e75da32b63dd8e8eb8d5ebe0afc1ba5cee2421b736e5ba5e8058054ea74b755b"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleHeroPropertyFilter.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleHeroPropertyFilter.cs",
+      "sha256": "9bd0a689d56a40ae2ad5ac47bfdb4d46977b960872f3cedf202397f87c54567d"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleJobSelection.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleJobSelection.cs",
+      "sha256": "a70bcf76877f756fa83f21cee8527d99e4556d01b94a072ad3b1e16a3c1d546f"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleMiningReward.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleMiningReward.cs",
+      "sha256": "93f4b413072b057b22049656aa9c2a44d311b7a82b5e172d4685b8d9848f678a"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleMissile.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleMissile.cs",
+      "sha256": "ba24958493db14e3ab2b26f11eb9612573c263ed37965afc226595e1bd0ef966"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleMover.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleMover.cs",
+      "sha256": "e8487e67b78379dfb1f41ebcd572ea5a5174d6ac1e9fd545d86c39a36ec16d95"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattlePropertySelection.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattlePropertySelection.cs",
+      "sha256": "37597c7c5bf6faed9e9f3b46db2c002bf39a1962d4a9f9cc6372c898b48336c8"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleSetting.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleSetting.cs",
+      "sha256": "cde6d055c972d6ad92ddc7ec5d6f53bd907647c43d5f41c8c5516aa0ea99c479"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleSkill.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleSkill.cs",
+      "sha256": "d27be4a84ccf7a1c013371c57f3ba0f6243c18b1d6882e66fc8f1e7f24f2b656"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleSkillParameter.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleSkillParameter.cs",
+      "sha256": "17885fd3f95681ba5e18249f37b8197e4e59e5846df3f751c97575aea4a930b0"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleSkillSelection.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleSkillSelection.cs",
+      "sha256": "33e0772556c8790b1ad3423fa054c4b6c193362736bf9e4cb941c4df69857bfa"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleText.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleText.cs",
+      "sha256": "f837d270e7a584f9ce9d45554e9921ef7a86e998e228bd1f1d849856cfed07f2"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleTrigger.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleTrigger.cs",
+      "sha256": "07f2a783ec00322529d301e68f0dafb4d7b5120dbfc6a94eaa1210b7643f54b5"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10BattleUnit.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10BattleUnit.cs",
+      "sha256": "a8afe148b5b1b25f5b4e30d0026932db0aa020c96b3ababb7dcf7c7dd02c2bfd"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRP10FormationSlotUnlock.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRP10FormationSlotUnlock.cs",
+      "sha256": "040935c54dbc2dcc9d8417069b6b3ce652568963342f6ae331f13eefb37a9a44"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRPlayerLevel.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRPlayerLevel.cs",
+      "sha256": "63ad10b1390d47f30765dc575a2cb919ce1f87d1c02b14a788ff4c15c4ec4a1b"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRPub.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRPub.cs",
+      "sha256": "954628e11ecaa70ac4be74988fd834c50ccd4fe63edc9c9daea78ae3cd9bf8eb"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRPubPool.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRPubPool.cs",
+      "sha256": "75d2afa091902495596523277024375e5b94d08849b50defd98016435db15af9"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRPubRule.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRPubRule.cs",
+      "sha256": "3851e6185de8ed98b45f0bf6059388cc828ad86bfac285b4151c8cf1478d589f"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRResearch.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRResearch.cs",
+      "sha256": "25b28574240161ad6ae1ff68f1f69e9f578fd5ad409448897f0dbfe027491baa"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRShop.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRShop.cs",
+      "sha256": "475110ec003d4581a1f96b968186175d255b3c58c1e5976fe7d42b35b6cfca1c"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRSideBar.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRSideBar.cs",
+      "sha256": "676806a39b1a22ea889c18df32a88dbc20e2bbabfba9dd7259efb374be8cda17"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRSignInNovice7.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRSignInNovice7.cs",
+      "sha256": "6385bf03fae6f3df73ba5d5550fa691f180b6509eb15e32d4adec270cb920d00"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRSignInRound.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRSignInRound.cs",
+      "sha256": "6eb3eb52f25e84d4bea26aee08681bc5be1f4ae917c65eff8d027479ac353a9a"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRSkill.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRSkill.cs",
+      "sha256": "ccefcb028cd74383199c1657b7df0321dec1adb99f597a24e18d04ab45e368b2"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRSkillGroup.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRSkillGroup.cs",
+      "sha256": "13c599d411a8ceb40a93af65753326a1f3601469d9e266eae897191f733884aa"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRSound.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRSound.cs",
+      "sha256": "5f809272b270c04a6c0fda538e58b5a94e45ee599def6d4f332b84a216e4f1c2"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRStageAction.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRStageAction.cs",
+      "sha256": "8e2766945f5b004c889d0215ddb10d1f483c13e2cf950ef45aae620de43fdbfd"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRStageActorInfo.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRStageActorInfo.cs",
+      "sha256": "670c531144268bfa97dc492ff6b5fd7523a9004387e8fa6815714acb81ae9f82"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRTalentTowerLevel.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRTalentTowerLevel.cs",
+      "sha256": "96406071f4fdd90876ba104061c20ecb68cc708027dfacb3944beaa82acc0740"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRTalentTowerPurchase.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRTalentTowerPurchase.cs",
+      "sha256": "3bb90a42a3cb3c0736fe6971036af75a634e9a6b04e06f648834bdcc2afd0059"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRTask.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRTask.cs",
+      "sha256": "ebcd8a0a6fe55abdebeeeefdeb62e2c2c448bfc3642efcc546770edeb2bb9a80"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRTaskGuideChapter.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRTaskGuideChapter.cs",
+      "sha256": "b0b72100a6052e58848b239f8f02054ec2bef5b45009d307ececbc683614934c"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRTaskRewards.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRTaskRewards.cs",
+      "sha256": "adeafeba8ca805936906864cb53dc3bdb380315413df2e491ca82fdb37b1954b"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRTigerResGroup.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRTigerResGroup.cs",
+      "sha256": "a6e7e3252be119d3d4f6c735d5f0575affefef5a3614120c426431476648f469"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRTower.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRTower.cs",
+      "sha256": "d331158ccc92f4631e089813d7059bb29e76ef7bb6c36c5322136df06b162b85"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRUISound.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRUISound.cs",
+      "sha256": "f2b4c3bfdeff5a6310784795ea258ba96291cacc129a1247f67e3e4a09d3187e"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRWorldMapCopy.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRWorldMapCopy.cs",
+      "sha256": "1db0d0e19bef0beef0f69414e364e9a6d1f5723a23ed5d98b6625a71d6188d39"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRWorldMapLabDecor.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRWorldMapLabDecor.cs",
+      "sha256": "698ebb16627cb5cb3c750bd7582abb27169374d9a0aabf4030590dc162ecdccf"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRWorldMapLabLocation.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRWorldMapLabLocation.cs",
+      "sha256": "3ffcec64653fae1bbe027f1913d5d4208c17f3da58dac2db39270ab8a1a83857"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/DRWorldMapLabRegion.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/DRWorldMapLabRegion.cs",
+      "sha256": "563bd25d470ba2ad8cbc50a26dfaab1b702b1bccaea03abf612d2f8d244ddff9"
+    },
+    {
+      "source": "Assets/Scripts/DataTable/UISoundAssetPathMap.cs",
+      "file": "Framework/Source/Assets/Scripts/DataTable/UISoundAssetPathMap.cs",
+      "sha256": "6f48afe1b60ffd21825c0ee9a783bd0a75e0770ba72ddbf94a15b97ab4dfa9d2"
+    },
+    {
+      "source": "Assets/Scripts/Utility/ClassCreate.cs",
+      "file": "Framework/Source/Assets/Scripts/Utility/ClassCreate.cs",
+      "sha256": "bcb4aa17df00be75686058e1580b6d19f41392f8ebf3949301424e81089d11ae"
+    },
+    {
+      "source": "Tools/BattleLab/Shim/GameHotfixShim.cs",
+      "file": "Framework/Source/Tools/BattleLab/Shim/GameHotfixShim.cs",
+      "sha256": "cbe30780eea0bc3cb927ad551f7d504d8d2480180f79237337211245a1447c56"
+    },
+    {
+      "source": "Tools/BattleLab/Shim/UnityEngineShim.cs",
+      "file": "Framework/Source/Tools/BattleLab/Shim/UnityEngineShim.cs",
+      "sha256": "1870dcc308581e50bd24d2f7bd7c40c4da3bcc6a25371db603d567c6d88970fb"
+    },
+    {
+      "source": "Assets/Scripts/BattleEvent/BattleEventUtility.cs",
+      "file": "Core/Source/Assets/Scripts/BattleEvent/BattleEventUtility.cs",
+      "sha256": "ea637f96f88dc696aca6c9c53e3bdd036be45fdcd9a31a6ac7875f911599dfd8"
+    },
+    {
+      "source": "Assets/Scripts/BattleEvent/StageFightResolver.cs",
+      "file": "Core/Source/Assets/Scripts/BattleEvent/StageFightResolver.cs",
+      "sha256": "da3b6f96cf754b23811e3b04e7fedc3f26278dbc6057cb2c1b2ce1b8d44c3d12"
+    },
+    {
+      "source": "Assets/Scripts/DataTableUtil/BattleText.cs",
+      "file": "Core/Source/Assets/Scripts/DataTableUtil/BattleText.cs",
+      "sha256": "857f9a2ecedd21dcb55931bb135b95a4de051655e807676350cc3b842470b458"
+    },
+    {
+      "source": "Assets/Scripts/DataTableUtil/DataCfgBattle.cs",
+      "file": "Core/Source/Assets/Scripts/DataTableUtil/DataCfgBattle.cs",
+      "sha256": "f06299c36384a331a72e72c2980c935a00fbb7c283978d901d3a8cd6f307dd76"
+    },
+    {
+      "source": "Assets/Scripts/DataTableUtil/DataCfgDrop.cs",
+      "file": "Core/Source/Assets/Scripts/DataTableUtil/DataCfgDrop.cs",
+      "sha256": "f8d804a25024913f5fa3020a2124899648b002af5c5108e0ba9a36712d854eae"
+    },
+    {
+      "source": "Assets/Scripts/DataTableUtil/DataCfgHeroProperty.cs",
+      "file": "Core/Source/Assets/Scripts/DataTableUtil/DataCfgHeroProperty.cs",
+      "sha256": "a50cbabc7d82df8c5eb395ca5570a109c1555400f3ab7da37a0b54d71e7cbf79"
+    },
+    {
+      "source": "Assets/Scripts/DataTableUtil/DataCfgP10BattleBuff.cs",
+      "file": "Core/Source/Assets/Scripts/DataTableUtil/DataCfgP10BattleBuff.cs",
+      "sha256": "38e09f843993b67522378530892cc2f65ddd1b739f15fe142d1982e5071779f1"
+    },
+    {
+      "source": "Assets/Scripts/DataTableUtil/DataCfgP10BattleSkillParameter.cs",
+      "file": "Core/Source/Assets/Scripts/DataTableUtil/DataCfgP10BattleSkillParameter.cs",
+      "sha256": "cb06203037d469abd5b44544d9a31c8fc4b662821afe73aa0a5521ff235b1c18"
+    },
+    {
+      "source": "Assets/Scripts/Event/FsBattleWave_FinishEventArgs.cs",
+      "file": "Core/Source/Assets/Scripts/Event/FsBattleWave_FinishEventArgs.cs",
+      "sha256": "aba974c785931678996ee36c05e0183da119de2ca5ac62a7eb53377ed47a9c3d"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Common/BattleLogType.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Common/BattleLogType.cs",
+      "sha256": "3567016e904e2c06a771b5d6989f5ba78e23a7dc394be64dece1adae10d4757c"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Common/FsBattleConstantDefine.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Common/FsBattleConstantDefine.cs",
+      "sha256": "6dd725ff9c65ef9c05815d8652b280617c53d6a7e946771bc0ffa3a396a179cd"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Common/FsBattleFlowTimer.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Common/FsBattleFlowTimer.cs",
+      "sha256": "a63ff38f017d40a04ee26d699634d27d70f5ffc7e61e99c69825ebcae0501ab7"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Common/FsBattleLog.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Common/FsBattleLog.cs",
+      "sha256": "243ca674df092ad321ebd971ffcee2910101587b5a2d1d0d1b9b21f1513e900c"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Common/FsBattleLogFileSink.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Common/FsBattleLogFileSink.cs",
+      "sha256": "1e4dadaf4c0cf4d028720ee4592b686f2ef4a6c4227966720a8214bca106716b"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Damage/FsArmorInfo.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Damage/FsArmorInfo.cs",
+      "sha256": "7ea9c347b2a9081d48295e6f18f4c7c95e75e2c3058ac57238a37014741b7eb1"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Damage/FsBuffCastInfo.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Damage/FsBuffCastInfo.cs",
+      "sha256": "55c83bc36e5f4d9c6c20e73b50682d0205ce60d3132f7df4f2ec823112c602c7"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Damage/FsBuffSingleCasterInfo.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Damage/FsBuffSingleCasterInfo.cs",
+      "sha256": "f5fc1262b05222706416ea5eff0755160ce32f85b81c24fde392a8fc888bd414"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Damage/FsChainSnapshot.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Damage/FsChainSnapshot.cs",
+      "sha256": "7127558c017b70e07b6d1592abad052882a475d78bef0c483103eb1de9f05bbf"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Damage/FsDamageInfo.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Damage/FsDamageInfo.cs",
+      "sha256": "907a567b3ebdc14160568df118c581d0612ee70490782dfbe6b9f441810a90e2"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Damage/FsDamageModifier.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Damage/FsDamageModifier.cs",
+      "sha256": "7a253f9ade42ad72de3c0629be29378d44d603eb297bce5b0e05c299b16c824b"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Damage/FsDamageSingleInfo.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Damage/FsDamageSingleInfo.cs",
+      "sha256": "5fff919493bfc48169c8129622d6ff88c6e0339f4f78320b00194843ad4268f7"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Damage/FsLinkableInfo.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Damage/FsLinkableInfo.cs",
+      "sha256": "a4d22a4f0c04225c5ed3c78af4cf1d8ab3ff5e8c3b4c7d3eb70d308e0fe7b338"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Damage/FsMpUseInfo.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Damage/FsMpUseInfo.cs",
+      "sha256": "a152dfaa0278c6c9d0e2c9e9cba15da656d189d357d73c6c39353dde1d10cfef"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Damage/FsResearchModifier.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Damage/FsResearchModifier.cs",
+      "sha256": "3603a11072d5b2429f1c06630a580bf6e5eca7c7833c5fc1915978a00866180e"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Damage/FsSkillUseInfo.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Damage/FsSkillUseInfo.cs",
+      "sha256": "e34b15985abbf141bb5c93c82cc6b4292f89dcdd2d6399c5ff47f90298a2d555"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Damage/P10SkillSourceKind.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Damage/P10SkillSourceKind.cs",
+      "sha256": "547b0321a9b4ff379d75f8efd29a5dedf1f7f7f046b86eec54604eb395d91080"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Data/BattleGambleResult.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Data/BattleGambleResult.cs",
+      "sha256": "d033a41beeedc3705ef37a17bc8785a1c74c3a89b5efb9411204df837046a39f"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Data/BattleMiningRewardData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Data/BattleMiningRewardData.cs",
+      "sha256": "28dd97ded2c94badfbc35e19cfb1b63f6d8464454249d72358ca1e3671d392dd"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Data/FsBattleFieldData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Data/FsBattleFieldData.cs",
+      "sha256": "e1d1bddfe2efad05140e2faa05180fd62a71828c5454bea9f5977df9552129b1"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Data/FsBattleHeroPropertyFilterData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Data/FsBattleHeroPropertyFilterData.cs",
+      "sha256": "8cef4028891e77c365c7f57c063d79663c91493ec842b14364bbd8e75bdffe84"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Data/FsBattleSkillParameterData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Data/FsBattleSkillParameterData.cs",
+      "sha256": "ca4a49cbeadf75d1f75467efc46f9f4555a7320d2575cf29ffe2c975a578be1e"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Data/FsBattleStartData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Data/FsBattleStartData.cs",
+      "sha256": "e77da229b0805d31ab0cc6811c6585fbab1e788289929da37daa1a7c9dda7da6"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Data/FsBuffDisableConfig.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Data/FsBuffDisableConfig.cs",
+      "sha256": "7690c30af7f535a38add62ce4a3790921e5fd4dacf3b0527937e49f8d8cc3974"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Data/FsP10BattleEventComboData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Data/FsP10BattleEventComboData.cs",
+      "sha256": "7dc834ed0fda65a91b4d3e4e68c997d344458e8f3bb84e35cc51ff51aabde32c"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Data/FsP10BattleEventData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Data/FsP10BattleEventData.cs",
+      "sha256": "1c59740dfe09cefeecf7d4f9227f537e36fba66b6981caa8854fbc7651275a48"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Data/FsUnitData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Data/FsUnitData.cs",
+      "sha256": "74cdf55b0f5e14f0bf1b0cb43fd0b7cfca216b85e929763eb9c70126afbb5351"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Data/LegacyRewardEvidence.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Data/LegacyRewardEvidence.cs",
+      "sha256": "1ac118f69c79a87c6bb09e392b85f9e05e1177fbcac392453bc6e32f59c70860"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Data/ObtainItemDisplayData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Data/ObtainItemDisplayData.cs",
+      "sha256": "9f2a6378c8ac2884a8052a84a9e2c211d981ace04c33a0f9f4bf809c4ef8bf86"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Data/P10EventInfo.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Data/P10EventInfo.cs",
+      "sha256": "5ca53f789220d3f328f2c18ff7c138c2153f3b29a883f033619afa380b11eba2"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Data/P10WaveSeedProvider.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Data/P10WaveSeedProvider.cs",
+      "sha256": "12cc04c5dad35e037aad9723e4ff930d745275b4f48852d1d4573a822908ab7b"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Data/UnitPosition.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Data/UnitPosition.cs",
+      "sha256": "e6daf4368a7ea8b4dcae642deae8641a55cb93bdf9165654b047478691df06a7"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Data/WaveData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Data/WaveData.cs",
+      "sha256": "a8e4973488777f2e1cc8e84e49fc05019e04401cc24466a100f34feffc9c0b93"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Events/EventTable.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Events/EventTable.cs",
+      "sha256": "ea18535bd975d6e0cecf73f4cedb27576fe7f5aeacb31eb26fbc48cdce466aad"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Events/FsEventTester.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Events/FsEventTester.cs",
+      "sha256": "552f85db1178e76e3a24f9d1bb07632c0c745c464c4e8cba0731ac8e1daf4a52"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Events/FsGameEventHandler.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Events/FsGameEventHandler.cs",
+      "sha256": "49947d85d422af40f2ef916d43878ddf368c1e69852b89c01c8f6adf2338c9de"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Events/GameEvent.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Events/GameEvent.cs",
+      "sha256": "2f9ed4148a16d4c50e982603e583ad913a35e7b82283c25190a2a33528862f76"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Events/GameEventHandler.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Events/GameEventHandler.cs",
+      "sha256": "3ef02a164fa0ae7458cd39acbd73d5f8521b3850ad3f3dd9cb2c410ab5867bca"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Events/GlobalEvents.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Events/GlobalEvents.cs",
+      "sha256": "d964a96e5f3eeee09d75003d24663e653ee77cc97c5c930bd999df8d5ac25619"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/GameViewClassDefine.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/GameViewClassDefine.cs",
+      "sha256": "cc7af1f90510bb587823abc194826c810e0166ac84a85dc16f173ec60f270ca9"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/AI/FsAutoBattleAI.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/AI/FsAutoBattleAI.cs",
+      "sha256": "392c677808c943a58238ffb736160a4da990b0d5381293e0bd4951553356c716"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/AI/FsTargetSelector.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/AI/FsTargetSelector.cs",
+      "sha256": "affaa9fcdc2285b956f2457940bb5da352606256435d1dbadd0e498efbe5b607"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/AI/FsUniteStrategyState.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/AI/FsUniteStrategyState.cs",
+      "sha256": "e23070c55fd26eb0f2d08c2767fd156b6eeac1764843f5d5acecba1098043f77"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/AI/FsUnitSelectUtils.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/AI/FsUnitSelectUtils.cs",
+      "sha256": "a1748766c050118d4b63ba8b46b33cd7896451861842cec42d0bc4f17edbdf8a"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/AI/FsUnitStrategyAI.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/AI/FsUnitStrategyAI.cs",
+      "sha256": "629a1646f2009a703896f64bd32040c339facdd455e03adb2eaa644c36253d22"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/AI/SkillAutoCastAI.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/AI/SkillAutoCastAI.cs",
+      "sha256": "e12c1a7bec2a8470f8e7a0991815ff654622872b9af0bfae9e7dba81b23a2de6"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Attack/AttackData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Attack/AttackData.cs",
+      "sha256": "a1c4f690ebf8bfea8b125c568d245ce4f6816ce551a39895eb94d4cd7c880b5c"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Attack/AttackHandler.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Attack/AttackHandler.cs",
+      "sha256": "6402f49ec5c7ad6e359ca470f9a1042e0abce35feae4e10d60950f4f3bda0d4c"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/BattleDamageStatistics.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/BattleDamageStatistics.cs",
+      "sha256": "00e7b9e232dd6e984af34ba3b7ad1c9636317be5fbb0bf32342472e6b242e7f0"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/BattleLogic/AfterFightService_Default.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/BattleLogic/AfterFightService_Default.cs",
+      "sha256": "df488fc0494d6f780bcf44e6ed61f7f88cd7c9204f2fd4eaadadceecefdae6c5"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/BattleLogic/FsBossMadService.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/BattleLogic/FsBossMadService.cs",
+      "sha256": "f30968179ca65a4bbac658e34fad7a4586d014b922fad0de6df0e69dc700ca79"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/BattleLogic/IAfterFightService.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/BattleLogic/IAfterFightService.cs",
+      "sha256": "f6050c46898e67db0e65baa12b919077b4b5815bea2bb35a9e5d47f6e12cbbb2"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Buff/BuffBase.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Buff/BuffBase.cs",
+      "sha256": "f699a2839c578e418768e52520f4994053a77b0abdb812eab68881debbf7720c"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Buff/BuffData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Buff/BuffData.cs",
+      "sha256": "df876019d86799e120710650c816927c8675966d91666435a5aec7bc2b7455ec"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Buff/BuffHandler.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Buff/BuffHandler.cs",
+      "sha256": "16de98b1b404a6f117e25a1428cb0d93ce3753de610ba7f6e7d522d2f18bd8aa"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Buff/FsBuffEffectKind.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Buff/FsBuffEffectKind.cs",
+      "sha256": "0a3ba36a4d302a1d4b172ebd8595b986a8030cd58316a2a2f059f2d3d4db62a1"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/BuffScripts/Buff_Stun.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/BuffScripts/Buff_Stun.cs",
+      "sha256": "507edcc97449794a45d43d95278a26e0718d87a4b6ca4507dfb2e3f06af39b7e"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/DataHelper/FsBattleDataService.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/DataHelper/FsBattleDataService.cs",
+      "sha256": "5f237879ba21c90446059cfeccc482340ba807673cf5776cf68cec06b051aefc"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/EquipmentSet/Definitions/EquipmentSetEffectDefinition.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/EquipmentSet/Definitions/EquipmentSetEffectDefinition.cs",
+      "sha256": "d661dabc52958c595fdde8ec3cc816f43b6ce93cbd7a0407bf341f6955a7590a"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/EquipmentSet/EquipmentSetRuntime.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/EquipmentSet/EquipmentSetRuntime.cs",
+      "sha256": "2b2f0b3ffea642fc1a311c89ac8f1d30053597f1c6eb37db4c2e26415fbafba6"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleBuffCacheService.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleBuffCacheService.cs",
+      "sha256": "373af246c11b79478e0c6f10182dad8e94ce8d36e16ecdc2e7fcb1c94ab1f0e0"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleEnemyAddService.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleEnemyAddService.cs",
+      "sha256": "3e0708308aea50d5b557dd064b28362e706011663411dde163cd7b183071298c"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleEventObjLogic.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleEventObjLogic.cs",
+      "sha256": "07f2423e29910712410ee7c829e6a0c953ed163f814a7adda07b431f30a6e0e4"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleGlobalDynamicService.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleGlobalDynamicService.cs",
+      "sha256": "f86023159a0b1fa0fb37db84c30d76fa7156b0c9b0d8f0d4129d19cd36831b66"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleItemLogic.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleItemLogic.cs",
+      "sha256": "588975099956aa53f398b2995f0345b3884cf79610212f793092e7504ea2bc2b"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleLogic.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleLogic.cs",
+      "sha256": "590a0f03f984d9b15b47cb618d1adfb3a6caddc20b593d6032cd41cac9533c91"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleLogic.InitSkillSelection.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleLogic.InitSkillSelection.cs",
+      "sha256": "c581cc084f9f9c83864bcfa7f6645bee4cdf34b7c1ac69b8e2a8e45db86cbbe2"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleLogic.SkillSelectionDirector.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleLogic.SkillSelectionDirector.cs",
+      "sha256": "8cd0a1652adcbe37fe68b631f2b03a5005a38e77e6d9437d43fa328ce183b733"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleLogic.TeamSkills.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleLogic.TeamSkills.cs",
+      "sha256": "2ad1d042bc9d5490e8bcaaae92870784b563a451d4f63da0514dde16bc416f8d"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleSceneEntityLogic.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleSceneEntityLogic.cs",
+      "sha256": "d66add623676fba30ae703841629fd340e527a8c0898cc5bb86f602442fbc868"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleSceneMapLogic.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleSceneMapLogic.cs",
+      "sha256": "2285087e5aab7267c4ce9df2539b9c905c08e7032e1c3772219ab3f433f10358"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleSimulate.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsBattleSimulate.cs",
+      "sha256": "91ed6c34bcef9215b23c1e5b964ea1f06a3880844fb8d4f003a6c4f701561f12"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsBuffFxEntityLogic.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsBuffFxEntityLogic.cs",
+      "sha256": "e8845cada1f7840b14d7bfdb318b0ff2ccde8ea45496055fbc22f8876b10cce4"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsBulletLogic.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsBulletLogic.cs",
+      "sha256": "6b916beef98d19a726115bf507795b10190a8ef055e0f3391578061f3592e787"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsCmd.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsCmd.cs",
+      "sha256": "84a8d2e9885ec5197e0291cdf471b5538e0bfd1696a2e08f07adda08528cf063"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsEntityLogic.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsEntityLogic.cs",
+      "sha256": "85b819277bb21e49791631f60c2799786905cc8bc073154c84de62612fd43b62"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsFxAttachToUnitLogic.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsFxAttachToUnitLogic.cs",
+      "sha256": "7015ecae455690acd95d3e0c7a595c97b3d4a678165d3e471fcdec9a8383ba5d"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsFxEntityLogic.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsFxEntityLogic.cs",
+      "sha256": "fa0c4af4327bf5d51b0a46e1cb1e3644cca33760085f80a64e8aecef1bf1e8c4"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsMissileLogic.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsMissileLogic.cs",
+      "sha256": "1d9588671693b51d5684bf143af28fb68029464711c937ad7cff9042cc856a85"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsPlayerControlUnitLogic.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsPlayerControlUnitLogic.cs",
+      "sha256": "c3c9c3bd408c0bbe4950a2f8f7d2db35b9959de0b12a309fc2b4a4fccdbef0af"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsRef.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsRef.cs",
+      "sha256": "1ada01748e8da82e524c364b7f0526a206af38c9165b1bfa59f99913c7b3733b"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/FsStatBuffFxEntityLogic.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/FsStatBuffFxEntityLogic.cs",
+      "sha256": "0d006e8f075afc7297587f44f3589fc25f28fbc56a201b2f79e4ad6ce839a538"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/GameEventDefine.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/GameEventDefine.cs",
+      "sha256": "28bbe8d92ef39709d9f410330df3ca2359c502c81fa6e8b2370e19f4dbebb67f"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Item/FsBattleItem.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Item/FsBattleItem.cs",
+      "sha256": "4e118d4f1d4eea560151b7cd2ac8d14b46d798f85d70202d4628d73ec0fbf7a4"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Adventure/FsSkillObtainConfig.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Adventure/FsSkillObtainConfig.cs",
+      "sha256": "fe889f708c942995726c2cebb325d985fffe32754b82c6630e96329dcb6d6d55"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Adventure/P10AdventureData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Adventure/P10AdventureData.cs",
+      "sha256": "f332a48139c6ae0f8020f954cb7297a67884a64e7c5cf522abb3f751b9c819d6"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/FsBuffModifier.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/FsBuffModifier.cs",
+      "sha256": "101d7296bee5751a38326d8dae8fdba9d1c1955c10b646b7624df35b131c224d"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/FsSingleBuffModifier.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/FsSingleBuffModifier.cs",
+      "sha256": "2ed423a44f6311dd9e9a0202efdb42439102c41603e71d87dd90d4570e0ce989"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/Legacy/P10Buff_Dot.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/Legacy/P10Buff_Dot.cs",
+      "sha256": "d1be25eb7d35ddb416a507495af4ff1d61cc8e3142c67cb29009b60b8d7d9645"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/Legacy/P10Buff_Stun.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/Legacy/P10Buff_Stun.cs",
+      "sha256": "1f7c9779d25622eb6e4a3a16390517a49ad1a6e46bf19d54d296ce14300ab75d"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/Legacy/P10Buff_Taunt.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/Legacy/P10Buff_Taunt.cs",
+      "sha256": "124cac771044358c4843fb49e930d20120bf4bb541b166c856b64a970b655ab8"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/P10BBufConfig.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/P10BBufConfig.cs",
+      "sha256": "7f0314608364986b5e4c91b9d85ea4dd05761f4b4c86717852c2c2a4e1427d8c"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/P10Buff_Disable.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/P10Buff_Disable.cs",
+      "sha256": "318707af8439c4e41df4909c9d36336675f435a3729ed77820b1a8e57fb9cd76"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/P10Buff_DMG.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/P10Buff_DMG.cs",
+      "sha256": "3bff983959285abf03ffb3e135a6673239a76de7a55ad025fbb391f0e9ef5cb5"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/P10Buff_Property.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/P10Buff_Property.cs",
+      "sha256": "ed9c279155286daa38ea1a2f86d77aac46334853d8d63d689d1ad44b4479c038"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/P10BuffBase.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/P10BuffBase.cs",
+      "sha256": "b677f1fa9b9b3f64b5b90cfb922ab9fa3fdc8869afa740d7325fd370cd70a5fe"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/P10BuffCaster.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/P10BuffCaster.cs",
+      "sha256": "fb3ba135f35256542e49a521044d492d42ddcb9b7dae932715955edd4eac86a0"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/Unique/P10Buff_Lighting.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/Buff/Unique/P10Buff_Lighting.cs",
+      "sha256": "80dec814325517a75c32ad858207da23c7ad16547ba1c5c475feee0a726cb180"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/EnemyAdd/P10EnemyAddConfig.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/EnemyAdd/P10EnemyAddConfig.cs",
+      "sha256": "65144fa909226844f2b79d04136bae3da803e2a76f273440b5a41c45f02becf4"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/EquipmentSetActionContext.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/EquipmentSetActionContext.cs",
+      "sha256": "912783b8bf457468020cd91b51da1a4a0f9d630713e86b9a06a396b964272bd2"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10BattleAuditTrace.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10BattleAuditTrace.cs",
+      "sha256": "2a346e72bb6814adf567e6c2a7cae67a2e67d4d365258f587f8efb562c0b5891"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10BattleSetting.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10BattleSetting.cs",
+      "sha256": "12b55bc965436bfd045f7b03eb0bd8ed3b3ac05f52731a1b3bc4c9ce42214393"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10BattleText.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10BattleText.cs",
+      "sha256": "2a91c9e0aa627e35258a8da945d89b79769741aaf1dedd6b5788722548098a1c"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10ConfigUtils.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10ConfigUtils.cs",
+      "sha256": "c0148b1b99d61eb087a7f41a5c735d241565696291c9989e7b8423b4251391df"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Damage.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Damage.cs",
+      "sha256": "78a6bf95b021bdd7b6d98707a3562f082b58e4321cf0f965196bef59977ad840"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10DataCfgProvide.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10DataCfgProvide.cs",
+      "sha256": "c6e711ccfcb83ead8e8f3b27a040cb7fc7af865fec24988d38d79d6c74fa1755"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10DataService.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10DataService.cs",
+      "sha256": "d4caf89ae8f28234977c71bb125024cbb4edad749d5d00870d3c83e570857066"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10EventSettleLog.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10EventSettleLog.cs",
+      "sha256": "1844372ce22caf77ea783d6331fcff9679a31a26e15eceb835ffd8bd3a92f903"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.AdventureSkillObtain.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.AdventureSkillObtain.cs",
+      "sha256": "add39fc9a0108f6f13cdbb27a1c8582c9b0ecff2d3c67868a8a01604230465a8"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.BattleData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.BattleData.cs",
+      "sha256": "6bc6e43f7e8c66cae2269fbb6adc646e357dc6510cdcd6bfa845a2ccb3adcaa2"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.ClassRequirement.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.ClassRequirement.cs",
+      "sha256": "3e561499c23eb137e7c5750f89da8527084394c46f4cec79865a3c0a00bed454"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.ClassSkillObtain.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.ClassSkillObtain.cs",
+      "sha256": "114edc708e3702a1c252cc2e620051c5aea61310ff842fff24b4c03457d2cc48"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.Combo.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.Combo.cs",
+      "sha256": "c32ed9c3bfb2133a49c3fc300877a1b3e3ffc172ced8dc6e7ecb4e54be1c212b"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.ComboAutoGen.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.ComboAutoGen.cs",
+      "sha256": "f176777465ab1738e04ad010de9610313b8e4ad23fe3c3f771bc479f9743bf9a"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.ComboPmoApply.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.ComboPmoApply.cs",
+      "sha256": "f07bb173575ad4e93639b7d2b573091d2136c2febd61bcd176ff22eb158a05ce"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.cs",
+      "sha256": "76dc2e613c44fac0e14e2be82e50ae34b0b4d19771b640fe3041c6d2209254f9"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.DamageEvent.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.DamageEvent.cs",
+      "sha256": "d04303f2a2557316678def38a5e8311ba7eee4ebbc564e962b7336a1198ee2df"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.DropItems.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.DropItems.cs",
+      "sha256": "38027e6618629cb1ec7280500b574f9fabc01d550cb2e394a0c4026972d5048e"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.JobSelection.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.JobSelection.cs",
+      "sha256": "ad144c05867426ae1c0c27b424d6b11e79690595e82a5e161a5c055c9ad45c72"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.PmoApply.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.PmoApply.cs",
+      "sha256": "dca4058253b5edd043cf8fcc00c51ddfe3759cbd29ee5eeac4a58df64005445d"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.SkillConfig.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.SkillConfig.cs",
+      "sha256": "32d94c564404cc8f34ebf80f0231ea0f15cfc3de6141a4df16cb11f66430289d"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.SkillHud.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.SkillHud.cs",
+      "sha256": "4321a851031576dd139b457839b7e1fff58c33b2411b31eba45148b945ccc11a"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.SkillObtain.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.SkillObtain.cs",
+      "sha256": "bc85890eb8c2f31dce75e66509e14b1db094ab8b7a9be70781a7b5661f771f97"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.SkillValue.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.SkillValue.cs",
+      "sha256": "eebe3161da61839e0b8b35d1e11485685f2fb2db3439c5fb8e57d1899bcdc251"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.UnitSkillConfig.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Ext.UnitSkillConfig.cs",
+      "sha256": "1ff2d6f6b5c2692964142377a3c4bde434a1894ad897accc5469e5383b48d2b4"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Mover.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Mover.cs",
+      "sha256": "2f76f907c9c079ac840eeef1bcc71c417bf686b890fe92503164ce0170bdfce0"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Selector.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Selector.cs",
+      "sha256": "4dc03bda95e36f1f81bb10cc8bdc33b1b0b4d579c8a360d7d2f25218892e47c0"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Skill.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10Skill.cs",
+      "sha256": "84e9ab42babbba1fc96b8e33285545414c0f0add2af2800a2898a03e562c0357"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10SkillModifier.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10SkillModifier.cs",
+      "sha256": "73a4321bcd4834994edade66c53d210ec7b344c2a08408b6318e6fe5a7eaa0c7"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10StageWaveBuilder.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10StageWaveBuilder.cs",
+      "sha256": "8500ec7feb72fe45985971738059809c806d798901594a93ab2ab49c6bdf1185"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10TestTuning.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10TestTuning.cs",
+      "sha256": "15ba3a19a39fedf09c16c308d79716a8301d909028f231dc39a11ffde3324684"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10TypeKeyFactory.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/P10/P10TypeKeyFactory.cs",
+      "sha256": "e3e4488e634ff71fa07e58b7c6420b922add6d069b4bc702979108fb2e095107"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/FsPolicyDecisionRecord.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/FsPolicyDecisionRecord.cs",
+      "sha256": "f14d68e0f2373f04e33333d05907f5083716cc973d135015b14e78d32a68a2ee"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/FsSelectionCodec.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/FsSelectionCodec.cs",
+      "sha256": "85c595c49b8638ad172e98d726164b5dd31c48c9e5584d785bc1da4d43f3eb95"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/FsSelectionContext.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/FsSelectionContext.cs",
+      "sha256": "5c35c9047bc7e76094a8e50ea49e737a6c6d40223edc332dba51f40ec49d0a27"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/FsSelectionContextBuilder.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/FsSelectionContextBuilder.cs",
+      "sha256": "95f7cea8e7d6b89fa968f7fe05ea7579bc72e813c075de05448b6f2d66abf527"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/FsSelectionKind.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/FsSelectionKind.cs",
+      "sha256": "6a66527b94eeeac6cf9fe3e33e3a7ce9b5abd362fb7b86460aad095086b18a1e"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/FsSelectionOption.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/FsSelectionOption.cs",
+      "sha256": "0fe225e01c301b3c46b06598bc36c221df594e13481c89b06ca85c3715b056c9"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/ISelectionPolicy.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/ISelectionPolicy.cs",
+      "sha256": "7c6450641810d6fe743ed5717244ae08919298cad34cedbf736ef9defd23288b"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/Policies/FsFixedPolicy.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/Policies/FsFixedPolicy.cs",
+      "sha256": "1833fda63a3a2fe0ad384a3de8be18359897f1ba933b01ee5166806a227203fa"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/Policies/FsHeroFirstPolicy.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/Policies/FsHeroFirstPolicy.cs",
+      "sha256": "a8311df50c4a3dc39d98de136a9cf7e82563fab828ce38f60e2d9d96ea9dd723"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/Policies/FsRarityFirstPolicy.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/Policies/FsRarityFirstPolicy.cs",
+      "sha256": "c2bc5562275d4da439b3632fcb40adcbc863e25c047693cacf0795c64ceeb71c"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/Policies/FsRealRandomPolicy.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/Policies/FsRealRandomPolicy.cs",
+      "sha256": "9f0c20444af5950c139bd103b6acde9aa2431162bb817b8fa6a2ddc39bba594a"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/Policies/FsSeededRandomPolicy.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Policy/Policies/FsSeededRandomPolicy.cs",
+      "sha256": "fc9b503f6023fb8613c5344863927bb68343057ec92f8dba51ec8835b8530ad8"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Position/FsBattlePositionManager.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Position/FsBattlePositionManager.cs",
+      "sha256": "d314329e7aaec85e6c7177a2387846462135a0c816753aea19723226b33192ee"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Service/DisplayCutService.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Service/DisplayCutService.cs",
+      "sha256": "4d90f6676d0777fff85749998fd48a03f817baceed6c7b74d573f82810ac515d"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/BattleExpData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/BattleExpData.cs",
+      "sha256": "7208e816a2ea67a1c0a5f5da03b921fa4e1655a425f5426c34ff23ce0e7df45c"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/P10PassiveSkill_Aura.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/P10PassiveSkill_Aura.cs",
+      "sha256": "b6b0ea1a4dbff5bc304626d9702eced93d5729810c79281b25c7950984b79af9"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/SkillBase.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/SkillBase.cs",
+      "sha256": "953d516a92f2e7892d9ad8cf92a081cc6c5ea8b5fcb9675c49fc7c6df6c6cdca"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/SkillCaster.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/SkillCaster.cs",
+      "sha256": "60ec5a1fad1073d94c04c055487bad7422331dd3ebb339fce6e0dc3c5d3761de"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/SkillData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/SkillData.cs",
+      "sha256": "18f89507c5cdcaa8f3f24df364ef49e1acf72e845ae8a3e1a0decb77950ba781"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/SkillHandler.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/SkillHandler.cs",
+      "sha256": "731b3ef0e2b378c84f86fc36f96b076f151eba2a3994cca7b26933cd3b7be4c5"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/SkillHandler_V2.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/SkillHandler_V2.cs",
+      "sha256": "40069fe6bebd06160d2e527e530feeabae71b3d7a53fa182fe0b126a30fc8031"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/SkillProperty.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/SkillProperty.cs",
+      "sha256": "8fd6a0d2c9619d1d4bf6e0af9b666298058024ba61bf2ce54215f5ae0c24d0d4"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/SkillSelectionData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/SkillSelectionData.cs",
+      "sha256": "4096c829599e4102244563a6bc08f4980c663879644ebf1cd7e912fd040a9280"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/SkillTeamProperty.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Skill/SkillTeamProperty.cs",
+      "sha256": "29b879525e1879ed24aae870862a0afe875bad52d8e4ad9b9e99d023b0b36374"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/SkillScripts/NormalAttackSkill.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/SkillScripts/NormalAttackSkill.cs",
+      "sha256": "9652fe8eaf7a5d810deb9db0668fe4513ed126afc9b5b024647675e2a87a2e12"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/SkillScripts/Passive/AttackBashSkill.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/SkillScripts/Passive/AttackBashSkill.cs",
+      "sha256": "ff5647821e563f84aa1750cb8ae32a17b5fa64a7cf84c92837e44a7d33111e60"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/SkillScripts/Passive/KillRecoverMp.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/SkillScripts/Passive/KillRecoverMp.cs",
+      "sha256": "ebe31378358ba6eab0b990e3b5bc8c769fd5f276087c24c35f555e6e42da32cd"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/SkillScripts/Passive/SkillBuffCaster.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/SkillScripts/Passive/SkillBuffCaster.cs",
+      "sha256": "7144c0fa27268f186de1d52f08591b4b27bdaa7650f690ce0d51a5c44d416f1c"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/SkillScripts/Passive/SkillBuffModifier.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/SkillScripts/Passive/SkillBuffModifier.cs",
+      "sha256": "ed36434bcbfc987996f4419e02b6300fa5b34f7369d574d19acdcddd8d297733"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/SkillScripts/Passive/SkillDamageInfoModifier.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/SkillScripts/Passive/SkillDamageInfoModifier.cs",
+      "sha256": "538597a67757bc01fcc21a644350c8b304595bd0a904a6a511f0b33b0db7bf8c"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/SkillScripts/Passive/SkillSingleBuffModifier.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/SkillScripts/Passive/SkillSingleBuffModifier.cs",
+      "sha256": "5641162dc3c1d0323887054d3778a6240ccd8a6eb1ea1af1955aabd6093b2233"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/SkillScripts/TestSkill.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/SkillScripts/TestSkill.cs",
+      "sha256": "3ec1a845f2f82c85445b1ad08315729a0d9faa93673105c62741f382def7eff5"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Trigger/SkillTrigger.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Trigger/SkillTrigger.cs",
+      "sha256": "e5a4db41d1ea3abe15fcb1c57af453f9e94961c5dcc7b878d48ef7c529a308f2"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Trigger/TriggerActionCastSkillYellowData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Trigger/TriggerActionCastSkillYellowData.cs",
+      "sha256": "c5d5342e70f0193597eb33319e0543421187ab124f92d44121ff62861d4eaa07"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Trigger/TriggerActionor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Trigger/TriggerActionor.cs",
+      "sha256": "4d3b0615e829d706bafff135434448b62063414248b7aaa3b0050f2697af5c6c"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Trigger/TriggerActionRule.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Trigger/TriggerActionRule.cs",
+      "sha256": "9a0a91312a6f2cedcd4c5800ea95a0a21f81df90d46b4c14423932c9cc6bf473"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Trigger/TriggerBase.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Trigger/TriggerBase.cs",
+      "sha256": "a99963591b6767f30f42f9266cd057e34287a34e6770448d3b435abd4b52cead"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Trigger/TriggerConditionor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Trigger/TriggerConditionor.cs",
+      "sha256": "07007d48aaadab1fd935cce600b6b2c8075c4c7c9b9dd89a798c5c731a7ffb76"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Trigger/TriggerData.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Trigger/TriggerData.cs",
+      "sha256": "273db28b127cd345d5448444522ca9f29593baca08e7f5f634437ebcafdbab14"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Trigger/TriggerExecutionGuard.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Trigger/TriggerExecutionGuard.cs",
+      "sha256": "9064005a59dbf03537104aefc47f3a79751a12cdbe140e14db291cb4d91503ec"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Trigger/UnitTrigger.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Trigger/UnitTrigger.cs",
+      "sha256": "7c281e1f409c9cec85ba35eb3b7d54a0905bb87f2af09d7371dd7ce96bf768ae"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsStatusBarLogic.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsStatusBarLogic.cs",
+      "sha256": "04ebfb57c622b7e0ea3d7aaadf1bd763d3c6906a129c64ed5bbdf4f23bec82ee"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsTeamHostLogic.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsTeamHostLogic.cs",
+      "sha256": "112f7bf485dd53f818525747cfc7db78123433459be420c28f5f874e240f4dd8"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitAI.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitAI.cs",
+      "sha256": "c5713cb8f4ca267c4375bd3543af4dc68871478ccb26954890236f04f48e164f"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitAI_V2.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitAI_V2.cs",
+      "sha256": "da3002d1e54292e70541b00f1c552bf68ffebbf8ef89b20730c06c564882cb9c"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitAIStateBase.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitAIStateBase.cs",
+      "sha256": "c4ea50890701d495a6d977b0ff424a5e953b9ac504db8d80b504764bfc7ee636"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitAIStateBase_V2.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitAIStateBase_V2.cs",
+      "sha256": "78973fa36642dad603164be18507b994fb8179f3e1fabff535b12190369fcb6c"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitLogic.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitLogic.cs",
+      "sha256": "752bd13ca8fde899831dd33864fe2f2d7491c3a2a762030949ecd15e6ce512cb"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitMoveHandler.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitMoveHandler.cs",
+      "sha256": "2e274cd642e1e51acc94aa8c9578094e40b2dd07ff80a572e53deef0f4c68dbc"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitMover.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitMover.cs",
+      "sha256": "59233968b9800f1559c802eaf94a9782b4346aaccdce2ccddce9cdc18bed917b"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitMover_V2.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitMover_V2.cs",
+      "sha256": "73b8c9bc447a1717dee4d575e7e1c8025d2b3f88b030cf554d4a7e2098ccce8f"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitMoveService.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitMoveService.cs",
+      "sha256": "7854e9aaf5ef3e8c636601fb6afc58985f85cfa520015c8d85de8def3ba1156c"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitProperty.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitProperty.cs",
+      "sha256": "f7c87dd17f7d0a8874ee9e6efc6aa0b93cfe48a5bc8d4b3ab6b5249201a53811"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitRandomMover.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitRandomMover.cs",
+      "sha256": "eaa4a9a1ab879c41fbe47e12e119ee7994d13d41a9075ba99fdaebb4c6a82418"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitStateFlags.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitStateFlags.cs",
+      "sha256": "6e35ec84868ebb8b71352e2c658d946386f22a39837e217d1c617472d8f997da"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitStatus.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/Unit/FsUnitStatus.cs",
+      "sha256": "98edab2aa8eb566f0b8622f9b295203e66c102425064d59a4b7350afde3fb1b5"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/Args/FsBattleWave_BuffEventArgs.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/Args/FsBattleWave_BuffEventArgs.cs",
+      "sha256": "697ef7ebe61a76b9d75a0c857b27d4df65697eb0d3f4a79f75b5d2e0d213791a"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/Args/FsBattleWave_DefaultEventArgs.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/Args/FsBattleWave_DefaultEventArgs.cs",
+      "sha256": "4d0bd54d671b307280a2f6d1c66aab161628d7a3438db8bf5be089ad12ff33e8"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/Args/FsBattleWave_DropEventArgs.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/Args/FsBattleWave_DropEventArgs.cs",
+      "sha256": "8108624504a9d861f421b290bebfb415dc4b7d31e925c4cd5cafd49f932326e0"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_AfterBattleDrop_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_AfterBattleDrop_Processor.cs",
+      "sha256": "960c1d7adccb87c75e5632487c9c1dbdae3d9ff66f4546f23a42d0cd42956e15"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_AllBegin_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_AllBegin_Processor.cs",
+      "sha256": "84e4f4fbaaab2c97c06ed8ad077c65035006e18acc3a2daf59dc163f8a3b538d"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_AllFinish_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_AllFinish_Processor.cs",
+      "sha256": "aed4142b853425a6fb769d382378ed548e5995254a7ff12ca135dd4ccc4392ef"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_ApplyCachedBuffs_State.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_ApplyCachedBuffs_State.cs",
+      "sha256": "cc7df34fe96e24793ba73ed73c0e8937c9a0ad7a7bf75dc3d2df001482252343"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_Buff_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_Buff_Processor.cs",
+      "sha256": "8cb3942701aec7000c839a37d13a4a738d165d7584e9312fde0a66b1f544917b"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_Chest_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_Chest_Processor.cs",
+      "sha256": "3eb62551a3351dbbdcac52edb8b21d097ed57a2b75ac94e6bf9dd8171b9bb9d3"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_ClickGambleBeforeBattle_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_ClickGambleBeforeBattle_Processor.cs",
+      "sha256": "d9fa1469597e8ef9b31d149ef0fc1fe39ffc112d85c9c08d58f844329f8f4294"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_Debug_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_Debug_Processor.cs",
+      "sha256": "67e40b71e9497cd16289f9894180e2089492800adf0fa7f0c064796777593a2a"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_DefaultEvent_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_DefaultEvent_Processor.cs",
+      "sha256": "a88c9e2b218c92f937009282c5aac79882c5a163ac0f7af1deff5ddfd287f63e"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_DefaultUpgrade_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_DefaultUpgrade_Processor.cs",
+      "sha256": "9f35b785c40d7bc156d605c29272bf0386d518c5b4a4fa3dd3501f64c16ad774"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_DisplayRarity_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_DisplayRarity_Processor.cs",
+      "sha256": "dc1b2b7f824c31567594e04d7a3594adbcf030c70bed7eef0c92b3c238d86222"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_DropEvent_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_DropEvent_Processor.cs",
+      "sha256": "aa110afcfa23f3c3d4085627af5cdb0fbccfe406583d051602c18433e36ca5be"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_EventProcessor_Base.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_EventProcessor_Base.cs",
+      "sha256": "bedb905fd1fa23bd3ce0fbd1ba26928fd0ca75d0aa7a69b2941c25891ed744a4"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_ExpUpgrade_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_ExpUpgrade_Processor.cs",
+      "sha256": "e3fede2acb8b7146b1cf5accfee932ae8151cf30240bad8fa609bd046fd55c19"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_Fight_ProcessorV2.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_Fight_ProcessorV2.cs",
+      "sha256": "10e6efea90b26846a716bbb6a017909f3164fbbe67013659ae7e62128d2b4c2f"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_JobUpgrade_State.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_JobUpgrade_State.cs",
+      "sha256": "2f9d9dccda207afde1dae66921c742a3704174707e61b8bb21d93eefd1ff8d40"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10Battle_WaitNext_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10Battle_WaitNext_Processor.cs",
+      "sha256": "bbe0fcd483799ec26613b1d9df088728b8b8c1838c98cc2312654dd6fd895303"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_Adventure_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_Adventure_Processor.cs",
+      "sha256": "b97f5beaafc37efda0d23b3e371c716cc3867444c2c11e8cf8f224b1f87716fd"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_Combo_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_Combo_Processor.cs",
+      "sha256": "9193ec5a5ae199c2478183604d77cbe4064182a1eea94c25a5913b494fd18cc7"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_Combo_State.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_Combo_State.cs",
+      "sha256": "331dc0b177155510728494d952981c0221bbe9356de140e29d28b699862264ec"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_ComboProperty_State.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_ComboProperty_State.cs",
+      "sha256": "e9a4d8938918de8941bbdb0a176f434e3b6e11c8c492283c8d126c0224d35fff"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_Fight_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_Fight_Processor.cs",
+      "sha256": "6498a28981cff56a40fac51ccaa34cacdc3fea93195a29bd22c03b4378cab79a"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_Loot_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_Loot_Processor.cs",
+      "sha256": "907479147f2ce179b4ed63d7dc388b9684b2bb979eee1f2800d05ba20fce929d"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_Mining_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_Mining_Processor.cs",
+      "sha256": "413c7f26174fcaa90188e8b79b8ce2dab42bccfd49596efecec86827fc175c59"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_Pact_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_Pact_Processor.cs",
+      "sha256": "04c703b7eb7157b925f38648f963d662e98fd68228186d47d28ee9aaff00b6fb"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_Scout_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_Scout_Processor.cs",
+      "sha256": "7110fc230d8add8456b076673a8bc6ca8069e408a36995aeffc21eb59f1a4a6a"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_Stat_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_P10BattleEvent_Stat_Processor.cs",
+      "sha256": "04054f0a8ced2145d59dd3f50c7ed2dbfbf86e7d57696d738d72f0cef440abb6"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_Processor_AllFinish_EnermyWin.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_Processor_AllFinish_EnermyWin.cs",
+      "sha256": "396c97ed243b0e19ad140e839abf0dc6429400fb9b98272a6aeabea9e15235c8"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_Processor_AllFinish_PlayerWin.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_Processor_AllFinish_PlayerWin.cs",
+      "sha256": "c1e0013247b472dc6a7e9b675f630ddb262206cd732a51fc86783ac6fe530a36"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_Processor_Base.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_Processor_Base.cs",
+      "sha256": "a17766e5005171521436e2b72a8852bbf228109fdeb60e623c693a700436405a"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_RollNextEvent_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_RollNextEvent_Processor.cs",
+      "sha256": "b27b56d981ef73e3959d00fb87e01c3469665cf8bdd7df1051269f9fe0500a21"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_SelectUpgrade_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_SelectUpgrade_Processor.cs",
+      "sha256": "5a0ed6ed3cef08bc5574406178cde9818fb560e12c9e4528d23ad28b88003207"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_SkillSelection_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_SkillSelection_Processor.cs",
+      "sha256": "4cffaf6e791e2cfe88e766b5b8746af246636ba4e8f2d357ad08509e33acff79"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_TicketBoxUpgrade_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_TicketBoxUpgrade_Processor.cs",
+      "sha256": "5f7aebe26fcfca7ca01e3dc55ee7c92dfae5c217199e0e49ed9825a795f55ab5"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_TitleDisplay_Processor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWave_TitleDisplay_Processor.cs",
+      "sha256": "8b90172e8ee124a7d8c56b22be8ab773723922fa24e9cc42206d2425deb0b7e8"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWaveEvent.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWaveEvent.cs",
+      "sha256": "9ed965324f18ba8dfafb6fbe45fc53a15598fb746c5b3646dfbfefd84376f1b2"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWaveEventInteract.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWaveEventInteract.cs",
+      "sha256": "9b7c610b7fe554f761250a975354f60c3b3d1ca0059e80b44c1a45e1dd65b2a3"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWaveProcessor.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWaveProcessor.cs",
+      "sha256": "62807e9f4609b96a099a5dd3b27037f0b2b878ab3e6f4b6e7587784a82da1ae8"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWaveState.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/FsBattleWaveState.cs",
+      "sha256": "f56bf5bd507ddc98f0db7ce1c3fb6b12beeadc2c9da1497d7aeaa88d482dc220"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/IBattleFsmCondition.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Logic/WaveProcessor/IBattleFsmCondition.cs",
+      "sha256": "2c8bbea7b21734d88791ecbcbcc57ab4cc6f754b51a2d7f1ff4bae316f6c8cb7"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Selector/FsUnitCheckUtils.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Selector/FsUnitCheckUtils.cs",
+      "sha256": "c140907a2fb691373105ab5d29a5bb98f3b33f8c67d0b31ee60d048705fac327"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Selector/UnitSelector.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Selector/UnitSelector.cs",
+      "sha256": "e82bd0bea2b5a304afd0ee0b5110f5e019ccf4c366375ff19e99945ec8858dd2"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Utils/CollisionUtils.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Utils/CollisionUtils.cs",
+      "sha256": "c67ff4fa2858f6ef8a3cbafc204b1b663850da0ac72cd1100781ab55e1af4343"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Utils/DistanceUtils.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Utils/DistanceUtils.cs",
+      "sha256": "097fe1472cf3e21c0eb448b92680ee9f2bb9e50cc4600084254ad6642094a331"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Utils/Factory.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Utils/Factory.cs",
+      "sha256": "f7b55579f3bb16d5762cb0f3606a1a64a422481ca8360512595a8610209eff90"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Utils/FsDebug.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Utils/FsDebug.cs",
+      "sha256": "c0e32601d23aba52d7455e5b23479d0550b4e00e1e225d59d4905fdde152cbeb"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Utils/FsLinkedList.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Utils/FsLinkedList.cs",
+      "sha256": "fe8908e779b67713155fa85134cba6580fb607a20c37c4ff956f0658233f83b1"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Utils/NumericProperties.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Utils/NumericProperties.cs",
+      "sha256": "343c91b642d2b5db217cbf333c74d6f411a052f70788412c540e6b1f136562cd"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Utils/Pool.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Utils/Pool.cs",
+      "sha256": "0018095c9e4b7abacee546b7d98128b63550362cdf23afffebdba67b5e825b9b"
+    },
+    {
+      "source": "Assets/Scripts/FrameSyncBattle/Core/Utils/SimpleFsm.cs",
+      "file": "Core/Source/Assets/Scripts/FrameSyncBattle/Core/Utils/SimpleFsm.cs",
+      "sha256": "9a3f2cf0438e86f1f84a99cd54f8a300b863cf0c785af995ffc20df75c1c8327"
+    },
+    {
+      "source": "Assets/Scripts/Procedure/BattleSceneData.cs",
+      "file": "Core/Source/Assets/Scripts/Procedure/BattleSceneData.cs",
+      "sha256": "007e66620e94c9af2bb4ca9d74ae06f5bf4cea2147645031feae29f63dc27819"
+    },
+    {
+      "source": "Assets/Scripts/UI/ViewItemStruct.cs",
+      "file": "Core/Source/Assets/Scripts/UI/ViewItemStruct.cs",
+      "sha256": "bd7adae29867f88565bee1575a410d3e4af6faf7c25efb96be04f08e9e00a646"
+    },
+    {
+      "source": "Assets/Scripts/Utility/DicCache.cs",
+      "file": "Core/Source/Assets/Scripts/Utility/DicCache.cs",
+      "sha256": "01cf0e7c9c3faebd74d2c5c513dd7d9dac9b7b2491c2eb8e7a2bb69b4d773a2d"
+    },
+    {
+      "source": "Tools/BattleLab/Shim/GameHotfixFacades.cs",
+      "file": "Core/Source/Tools/BattleLab/Shim/GameHotfixFacades.cs",
+      "sha256": "c01fcbdffd740590ffb9e73fd1aaec48336e57f104702b3ebd5102454cbaf831"
+    },
+    {
+      "source": "Tools/BattleLab/Shim/NamespaceShims.cs",
+      "file": "Core/Source/Tools/BattleLab/Shim/NamespaceShims.cs",
+      "sha256": "4342b019530e402c8d445ca350785013d1e2c339f03836bd44240a64f5ac81cf"
+    },
+    {
+      "source": "Tools/BattleLab/Shim/ViewLayerShim.cs",
+      "file": "Core/Source/Tools/BattleLab/Shim/ViewLayerShim.cs",
+      "sha256": "5d3678686334a70082c92cc45db8ff5bf96a0c745a7e80bbf1edc76fbe2998a9"
+    },
+    {
+      "source": "Tools/BattleLab/P10Battle.Harness/BattleBuilder.cs",
+      "file": "Harness/Shared/BattleBuilder.cs",
+      "sha256": "3b5a34ee9a70119e0d6afd86f1abdc2caef9466bf2a87e4bfd504606ba0c91aa"
+    },
+    {
+      "source": "Tools/BattleLab/P10Battle.Harness/BattleJsonConfig.cs",
+      "file": "Harness/Shared/BattleJsonConfig.cs",
+      "sha256": "c1ed0a914849d2911f40797a2fa2fdb17cebfe9ecc39e2bd8635864a5bac0a35"
+    },
+    {
+      "source": "Tools/BattleLab/P10Battle.Harness/BattleRunner.cs",
+      "file": "Harness/Shared/BattleRunner.cs",
+      "sha256": "56c0d131fd5fed3deba9c73c6ae229756127417ae8f433d39ea1195dfafef100"
+    },
+    {
+      "source": "Tools/BattleLab/P10Battle.Harness/HarnessBattle.cs",
+      "file": "Harness/Shared/HarnessBattle.cs",
+      "sha256": "744cda0fed688a7ac0143d4ef52f38144dca42e7f5c30f1ec4bb6f76e898a443"
+    },
+    {
+      "source": "Tools/BattleLab/P10Battle.Harness/HarnessEquipSpec.cs",
+      "file": "Harness/Shared/HarnessEquipSpec.cs",
+      "sha256": "327add367584a34e9c4581d6539c6541e643ea00788f5fcf585d0e5989cb4c1e"
+    },
+    {
+      "source": "Tools/BattleLab/P10Battle.Harness/HarnessHeroAttr.cs",
+      "file": "Harness/Shared/HarnessHeroAttr.cs",
+      "sha256": "bc9732eb0bdcc64730b7ec0dd86fd654ad92a77c343035f2bd8b4ab1b36016b1"
+    },
+    {
+      "source": "Tools/BattleLab/P10Battle.Harness/LayoutLoader.cs",
+      "file": "Harness/Shared/LayoutLoader.cs",
+      "sha256": "39817f365e1bb4783a0de86b51d31cfc0fa652b020a5b0143090b267c3e6bc00"
+    },
+    {
+      "source": "Tools/BattleLab/P10Battle.Harness/Program.cs",
+      "file": "Harness/Shared/Program.cs",
+      "sha256": "f317fb5889bef389fe629c93e4d47fa9837fb69c6bfc61a016dae98408044007"
+    },
+    {
+      "source": "Tools/BattleLab/P10Battle.Harness/SkillGainAuditRecorder.cs",
+      "file": "Harness/Shared/SkillGainAuditRecorder.cs",
+      "sha256": "1ec58ca54cddfaa3c45a2a45914e6df8e506d8793c6ea6a1552952744fed071d"
+    },
+    {
+      "source": "Tools/BattleLab/P10Battle.Harness/StandaloneTableLoader.cs",
+      "file": "Harness/Shared/StandaloneTableLoader.cs",
+      "sha256": "d2a14222fe21510f23d708344b58271df557297418a00903c67f29e97534db4d"
+    },
+    {
+      "source": "Research/Level/Script/Harness/CombatLedger.cs",
+      "file": "Harness/Level/CombatLedger.cs",
+      "sha256": "93242e44600a3cac37c2a6fe65a3259b06a926529e8df9640347fea7cdab0c75"
+    },
+    {
+      "source": "Research/Level/Script/Harness/CoreReadAdapter.cs",
+      "file": "Harness/Level/CoreReadAdapter.cs",
+      "sha256": "fd287d315f3db1110b38cb57eae5d6f0eb79168d7520cad32c385544d7349788"
+    },
+    {
+      "source": "Research/Level/Script/Harness/DecisionContracts.cs",
+      "file": "Harness/Level/DecisionContracts.cs",
+      "sha256": "9d7b801268021771f25edb487f92ed5c118c329848f6a0a24661378a04c3d3fe"
+    },
+    {
+      "source": "Research/Level/Script/Harness/DecisionSnapshot.cs",
+      "file": "Harness/Level/DecisionSnapshot.cs",
+      "sha256": "47d57b947f83290c868d178ebe10b82a1c796949d9386b0880136565050f0c37"
+    },
+    {
+      "source": "Research/Level/Script/Harness/EffectSnapshotBuilder.cs",
+      "file": "Harness/Level/EffectSnapshotBuilder.cs",
+      "sha256": "4eca6d20fbc0cc4b1d271d471b3ebecdb33bf9e0582d1b5edaba6ced7608425d"
+    },
+    {
+      "source": "Research/Level/Script/Harness/EventDecisionAdapters.cs",
+      "file": "Harness/Level/EventDecisionAdapters.cs",
+      "sha256": "1b95a49253ded235fee26c0de0a793287e1bffa603eb7411eba957e1b5629024"
+    },
+    {
+      "source": "Research/Level/Script/Harness/LevelCatalog.cs",
+      "file": "Harness/Level/LevelCatalog.cs",
+      "sha256": "033bf9338f19a75f5f5ca958b6d83e1fd0f9857a4c6fec6ab9e64bf960fc6237"
+    },
+    {
+      "source": "Research/Level/Script/Harness/LevelConfigurationProbe.cs",
+      "file": "Harness/Level/LevelConfigurationProbe.cs",
+      "sha256": "9a9ea292063f82c2fed11da98e8ca03d6ab96681951f0c40bdfe9e26ccc2e2bd"
+    },
+    {
+      "source": "Research/Level/Script/Harness/LevelSession.cs",
+      "file": "Harness/Level/LevelSession.cs",
+      "sha256": "7abf98aefc7bc0da07eea83203a1462439b026d5f76d1ed04c7504ca6b149e7f"
+    },
+    {
+      "source": "Research/Level/Script/Harness/LevelStdio.cs",
+      "file": "Harness/Level/LevelStdio.cs",
+      "sha256": "634bfa99039a7bdbc688535dbb15c9a0f3ce94380462111869b73894a08ae4d6"
+    },
+    {
+      "source": "Research/Level/Script/Harness/MechanismAuditExporter.cs",
+      "file": "Harness/Level/MechanismAuditExporter.cs",
+      "sha256": "92d271a448f6b511fb7d03be979b487c065d4f96c5c6610377377fad0bcf1ea5"
+    },
+    {
+      "source": "Research/Level/Script/Harness/MechanismComboBuilder.cs",
+      "file": "Harness/Level/MechanismComboBuilder.cs",
+      "sha256": "7d0cabc64efa818a983c3ed6d9778ed3415b86cfa880977816ce74a079dfc9d0"
+    },
+    {
+      "source": "Research/Level/Script/Harness/MechanismConfigReader.cs",
+      "file": "Harness/Level/MechanismConfigReader.cs",
+      "sha256": "24c83234572cd4c8c3007747900f4ca8a539195e088d627b864db8b93c2fabaa"
+    },
+    {
+      "source": "Research/Level/Script/Harness/MechanismContracts.cs",
+      "file": "Harness/Level/MechanismContracts.cs",
+      "sha256": "9d580c276571d891136f75f735cf3c3a4b36678d2a823fd7c253e397badeb28b"
+    },
+    {
+      "source": "Research/Level/Script/Harness/MechanismDefinitionBuilder.cs",
+      "file": "Harness/Level/MechanismDefinitionBuilder.cs",
+      "sha256": "0dc60e0601c95fb1bfdb36009bf7399ef9a4dbf05314519bc47dff2c3d7f6fdd"
+    },
+    {
+      "source": "Research/Level/Script/Harness/MechanismExecutionBuilder.cs",
+      "file": "Harness/Level/MechanismExecutionBuilder.cs",
+      "sha256": "427b1c67fd8a0105e13dd744b0b5351337733a804e1e9ce4b4271d8a82d2adbe"
+    },
+    {
+      "source": "Research/Level/Script/Harness/MechanismFrozenSchema.cs",
+      "file": "Harness/Level/MechanismFrozenSchema.cs",
+      "sha256": "f44c9a67684a23324ba8985c7cf28819840b03c580f6a628179baf52f41894ad"
+    },
+    {
+      "source": "Research/Level/Script/Harness/MechanismGateEvidence.cs",
+      "file": "Harness/Level/MechanismGateEvidence.cs",
+      "sha256": "502f69119fd3b2220ba305ee59a6fad8fc603d1b97cda58bf5bd540bf0fff8b2"
+    },
+    {
+      "source": "Research/Level/Script/Harness/MechanismOwnerBinding.cs",
+      "file": "Harness/Level/MechanismOwnerBinding.cs",
+      "sha256": "18126f1ee2da1b3e3f2f6bf0c94d16162be670083260f167527bb0fc63ca98fd"
+    },
+    {
+      "source": "Research/Level/Script/Harness/MechanismParameterBuilder.cs",
+      "file": "Harness/Level/MechanismParameterBuilder.cs",
+      "sha256": "fc248b09e68aa3a634e31eaaea445a8ebe284ac899a8e71fe996f4d587107ea6"
+    },
+    {
+      "source": "Research/Level/Script/Harness/MechanismPublicState.cs",
+      "file": "Harness/Level/MechanismPublicState.cs",
+      "sha256": "9300cfd22dceddb7f7ee01a26be8449b619ce332d70270a948b5a8ed90d7fc23"
+    },
+    {
+      "source": "Research/Level/Script/Harness/MechanismRegistry.cs",
+      "file": "Harness/Level/MechanismRegistry.cs",
+      "sha256": "6580884b521218215b9fc1c6d473e3194d38f178aa9c0b7d8951e73cbb3e41fe"
+    },
+    {
+      "source": "Research/Level/Script/Harness/MechanismScoutRules.cs",
+      "file": "Harness/Level/MechanismScoutRules.cs",
+      "sha256": "ed90ea93a4215ddd294ab0337c1d5d4554371f1251b613ec030e9e971c933920"
+    },
+    {
+      "source": "Research/Level/Script/Harness/MechanismSelectionPrerequisites.cs",
+      "file": "Harness/Level/MechanismSelectionPrerequisites.cs",
+      "sha256": "6f06469c5c6d689b3df69a52fb0c46a8516e6c09a002274d06aec084c705a5f3"
+    },
+    {
+      "source": "Research/Level/Script/Harness/MechanismSnapshotBuilder.cs",
+      "file": "Harness/Level/MechanismSnapshotBuilder.cs",
+      "sha256": "dd46c725c297c7dad596c01301bda0c15bd320fd29f17d116ffb49a2bd5a1ad1"
+    },
+    {
+      "source": "Research/Level/Script/Harness/MechanismTestAccess.cs",
+      "file": "Harness/Level/MechanismTestAccess.cs",
+      "sha256": "8f45a431f65d61ec2a041630174e4445eb9daa5be649c194107c0adf9a22471a"
+    },
+    {
+      "source": "Research/Level/Script/Harness/MinimalEventsSnapshot.cs",
+      "file": "Harness/Level/MinimalEventsSnapshot.cs",
+      "sha256": "46d653f364348181dbcd6f1a1f5db4ca6475be04b12f0b9f296c184944185f75"
+    },
+    {
+      "source": "Research/Level/Script/Harness/PersistentStateSnapshot.cs",
+      "file": "Harness/Level/PersistentStateSnapshot.cs",
+      "sha256": "e491f316309eaabc66cfa7bd925022ec8cfd481579b6a2762303dbcf4f11b123"
+    },
+    {
+      "source": "Research/Level/Script/Harness/SkillSemanticCatalog.cs",
+      "file": "Harness/Level/SkillSemanticCatalog.cs",
+      "sha256": "375cb70e163369fded05dfaabccc25f40acb0fd4eb7745e1c14a19df239ef573"
+    },
+    {
+      "source": "Research/Level/Script/Harness/UnitLifecycleTrace.cs",
+      "file": "Harness/Level/UnitLifecycleTrace.cs",
+      "sha256": "22258c43cb49c30a4f4e0a6ded551a8603de571859fd3678a82f335d6e6a41aa"
+    },
+    {
+      "source": "Research/Level/Script/Harness/V3DecisionSnapshot.cs",
+      "file": "Harness/Level/V3DecisionSnapshot.cs",
+      "sha256": "102f0436d9c570e6af5bcab8c959d1ddcce712c573fdb7deec22c9c344c118ac"
+    },
+    {
+      "source": "Research/Level/Script/Harness/V3PropertyValidation.cs",
+      "file": "Harness/Level/V3PropertyValidation.cs",
+      "sha256": "9cd335f6e68ca1e09065a3913ea56e28c5489da7dfd80c3ef57ed56c0487fd23"
+    },
+    {
+      "source": "Assets/GameFramework/LICENSE.md",
+      "file": "ThirdParty/GameFramework/LICENSE.md",
+      "sha256": "ccc12da6cd3ae1b444591a6e4091132b997a3e76aac38e805b211b2d38f09fbf"
+    }
+  ]
+}

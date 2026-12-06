@@ -63,3 +63,9 @@ obj/
 # Reviewed paired experiment configuration templates; no results/data.
 !/Experiments/PVP/configs/v1_paired50.json
 !/Experiments/PVP/configs/v2_paired50.json
+# Standalone build metadata; source snapshots only, no experiment artifacts.
+!/Standalone/BattleLab/NuGet.Config
+!/Standalone/BattleLab/source-map.json
+/Standalone/BattleLab/out/
+/Standalone/BattleLab/input/
+/Standalone/BattleLab/artifacts/

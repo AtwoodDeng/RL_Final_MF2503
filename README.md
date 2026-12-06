@@ -50,3 +50,7 @@ PVP 项目声明 Python 3.12，依赖见 [pyproject.toml](PVP/Script/pyproject.t
 ## 分实验运行说明
 
 见 [实验运行索引](Experiments/README.md)：PVP v1/v2、LEVEL表示与技能价值、双初值种子、R0–R4奖励、价值回归/蒸馏、DQN及C0–C3课表与更新粒度。各说明区分当前入口和依赖本地冻结输入的历史复现。
+
+## 独立战斗运行器
+
+[Standalone/BattleLab](Standalone/BattleLab/README.md) 提供可脱离主游戏工程构建的 Framework、Core 与 Harness 源码子集和启动脚本。不需要 Unity；真实战斗仍需另行准备同版本游戏数据快照、布局及战斗配置。Python 训练流程的外部依赖仍按上述说明准备。

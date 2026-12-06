@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>P10Battle.Core</AssemblyName><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup>
+  <ItemGroup><Compile Include="Source/**/*.cs" /></ItemGroup>
+  <ItemGroup><ProjectReference Include="../Framework/P10Framework.csproj" /></ItemGroup>
+</Project>
