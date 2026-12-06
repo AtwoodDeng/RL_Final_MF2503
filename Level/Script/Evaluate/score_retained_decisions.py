@@ -228,6 +228,12 @@ def main():
                 cards = []
                 for i, card in enumerate(semantic.get("candidates") or []):
                     raw = (audit[i] or {}).get("rawCardKey")
+                    effects = [dict(kind=e.get("kind"), slot=e.get("slot"),
+                                    property=e.get("property"), operation=e.get("operation"),
+                                    level=e.get("level"), value=e.get("value"),
+                                    template=(e.get("parameters") or {}).get("templateType"),
+                                    reference=(e.get("reference") or "")[:24])
+                               for e in card.get("effects") or []]
                     cards.append(dict(face=face_of(card["category"], raw, card),
                                       roll=roll_of(card, audit[i] or {}),
                                       raw=raw,
@@ -235,6 +241,7 @@ def main():
                                       actionKind=card["actionKind"],
                                       rarity=card.get("rarity"),
                                       target=(audit[i] or {}).get("target"),
+                                      effects=effects,
                                       property=(main_effect(card) or {}).get("property"),
                                       operation=(main_effect(card) or {}).get("operation"),
                                       value=(main_effect(card) or {}).get("value")))
